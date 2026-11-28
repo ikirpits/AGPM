@@ -1,0 +1,278 @@
+record_no,databases,title,first_author,year,doi,stage_outcome,criterion_code,note
+1,ACM; Scopus,"KIBO, a new hybrid software development method with enhanced information systems auditing capability",Kirpitsas I.,2026,10.1016/j.infsof.2025.107958,Included,,
+3,ACM; Scopus,Agile governance practices by aligning CMMI V2.0 with portfolio SAFe 5.0,Henriquez V.,2025,10.1016/j.csi.2024.103881,Not retrieved,EC5,full text not obtained
+5,ACM,Unified Agile Governance Framework (UAGF): Bridging Agile Practice Gaps in Distributed Software Teams,Masud,2026,10.1145/3801619.3801677,Included,,
+7,ACM,Hybrid Agile-Waterfall Methodology for Philippine Public Sector Procurement Planning System,Gamido,2026,10.1145/3789418.3789438,Included,,
+9,ACM,Genetic algorithm based probabilistic model for agile project success in global software development,Shameem,2023,10.1016/j.asoc.2023.109998,Excluded at title and abstract,EC2,no governance dimension
+11,ACM,AI Governance and the Decentralization of Technology Production: An Investigation of AI-Based IPA Bots,Kathuria,2026,10.1287/isre.2023.0588,Excluded at title and abstract,EC1,unrelated to software development methods
+13,ACM; Scopus,The Evolution of Agile and Hybrid Project Management Methodologies: A Systematic Literature Review,Leech B.,2026,10.1145/3779657.3779696,Included,,
+15,ACM,Agile-CMMI V2.0 alignment: Bringing to light the agile artifacts pointed out by CMMI,Henriquez,2022,10.1016/j.csi.2021.103610,Not retrieved,EC5,full text not obtained
+17,ACM,A study of value in agile software development organizations,Alahyari,2017,,Excluded at title and abstract,EC2,"value aspects, no governance or control"
+18,ACM,Predicting failures in agile software development through data analytics,Batarseh,2018,10.1007/s11219-015-9285-3,Excluded at title and abstract,EC2,failure prediction analytics
+20,ACM; Scopus,"Balancing organizational alignment, team autonomy, and control in large-scale agile organizations",Daemen B.,2026,10.1016/j.infsof.2025.107998,Not retrieved,EC5,full text not obtained
+22,ACM,Agile Bureaucracy in the Digital Age: Assessing the Public Service Delivery in Jambi City,Mutiarin,2024,10.4018/ijpada.356405,Excluded at title and abstract,EC1,public bureaucracy
+24,ACM,What helps Agile remote teams to be successful in developing software? Empirical evidence,Adzgauskaite,2025,10.1016/j.infsof.2024.107593,Excluded at title and abstract,EC2,remote team success factors
+26,ACM; Scopus,Artefacts and agile method tailoring in large-scale offshore software development programmes,Bass J.M.,2016,10.1016/j.infsof.2016.03.001,Not retrieved,EC5,full text not obtained
+28,ACM; Scopus,Security Under Pressure: How Agile Teams Experience and Manage Security Requirements,Andreasen D.V.,2026,10.1007/978-3-032-21423-2_8,Not retrieved,EC5,full text not obtained
+30,ACM; Scopus,Defining an integrated agile governance for large agile software development environments,Qumer A.,2007,10.1007/978-3-540-73101-6_23,Included,,
+31,ACM,Enhancing the Auditability of the Agile XP Software Development Process in the Context of EU Medical Device Regulations,Alsaadi,2021,,Not retrieved,EC5,full text not obtained
+32,ACM,The pragmatics of hybridity: A grounded theory of method integration in software engineering projects,Adaba,2026,10.1016/j.jss.2026.112790,Not retrieved,EC5,full text not obtained
+34,ACM; IEEE; Scopus,Scaling agile software development through lean governance,Ambler S.W.,2009,10.1109/sdg.2009.5071328,Included,,
+36,ACM; Scopus,Advancing XAI Development: An Agile Framework for Human-Centered and Explainable AI,Campos J.,2025,10.1007/978-3-031-93412-4_2,Excluded at title and abstract,EC2,explainable AI framework
+38,ACM,Software development governance (SDG): report on 2nd workshop,Dubinsky,2009,10.1145/1598732.1598760,Excluded at full text,EC3,"Workshop report summarising discussions; little method detail and thin agile evidence, not a research paper."
+40,ACM,Coordination in co-located agile software development projects,Strode,2012,10.1016/j.jss.2012.02.017,Excluded at title and abstract,EC2,coordination in agile teams
+42,ACM,Deriving and Validating Requirements Engineering Principles for Large-Scale Agile Development: An Industrial Longitudinal Study,Saeeda,2026,10.1145/3786583.3786906,Excluded at title and abstract,EC2,requirements engineering principles
+44,ACM,Outsourcing agile projects with time-and-material contracts: a trust-control duality perspective,Persson,2026,10.1504/ijbis.2026.150759,Not retrieved,EC5,full text not obtained
+46,ACM,A model-driven framework to support strategic agility: Value-added perspective,Tsilionis,2022,10.1016/j.infsof.2021.106734,Excluded at title and abstract,EC2,strategic agility model
+48,ACM; Scopus,A Hybrid Project Management Framework for Large-Scale ERP Implementations: Design and Empirical Validation,Masud S.M.,2026,10.1145/3801619.3801645,Not retrieved,EC5,full text not obtained
+50,ACM,Risk Centric Activities in Secure Software Development in Public Organisations,Jaatun,2017,10.4018/ijsse.2017100101,Not retrieved,EC5,full text not obtained
+52,ACM; Scopus,Agile software development at scale,Ambler S.W.,2008,10.1007/978-3-540-85279-7_1,Included,,
+53,ACM,An architecture governance approach for Agile development by tailoring the Spotify model,Salameh,2022,10.1007/s00146-021-01240-x,Not retrieved,EC5,full text not obtained
+55,ACM,An exploratory study of sustaining organisational agility,Senapathi,2025,10.1016/j.infsof.2025.107842,Excluded at title and abstract,EC2,organisational agility
+57,ACM,AI-Driven Agile Systems Engineering Approach for Managing Cross-System Interactions,de Oliveira,2026,10.1016/j.procs.2025.08.219,Excluded at title and abstract,EC2,AI-driven systems engineering
+59,ACM,Cloud data access governance and data security using distributed infrastructure with hybrid machine learning architectures,Tamizshelvan,2024,10.1007/s11276-024-03658-9,Excluded at title and abstract,EC1,cloud data governance
+61,ACM; Scopus,Toward Procedural AI Governance: Designing a Phase Model for AI Development Projects,Weber M.,2025,10.1007/978-3-031-93979-2_6,Not retrieved,EC5,full text not obtained
+63,ACM; Scopus,Controlling and monitoring agile software development in three dutch product software companies,Cheng T.-H.,2009,10.1109/sdg.2009.5071334,Included,,
+65,ACM,Pair programming and agile software development: experiences in a college setting,Sherrell,2006,,Excluded at title and abstract,EC2,pair programming teaching
+66,ACM,Technical Agility and Systems Thinking in the Delivery of Military Simulation Training,Quilliam,2026,10.1177/10468781261437540,Excluded at title and abstract,EC1,military simulation training
+68,ACM,Implications of regulatory policy for building secure agile software in Nigeria: A grounded theory,Ardo,2023,10.1002/isd2.12285,Not retrieved,EC5,full text not obtained
+70,ACM; IEEE; Scopus,Organizational Type Mismatch in Agile SMEs,Henriquez V.,2023,10.1109/mitp.2023.3244409,Included,,
+72,ACM,Governing AI in Practice: A Typology of Four Risk-Driven Archetypes,Shteriyanov,2026,10.1145/3793653.3793787,Excluded at title and abstract,EC1,AI governance case
+74,ACM; Scopus,Development of risk controlling mechanism and tools for agile projects in telecommunications,Grishunin S.,2020,10.1007/978-3-030-65729-1_23,Included,,
+76,ACM,Aspects of modelling requirements in very-large agile systems engineering,Liebel,2023,10.1016/j.jss.2023.111628,Excluded at title and abstract,EC2,"requirements modelling, no governance"
+78,ACM,Evaluation of a Maturity Model for Agile Governance in ICT using Focus Group,de Almeida,2015,,Not retrieved,EC5,full text not obtained
+79,ACM,A Computer-Aided Intelligent Evaluation Model for Accounting Data Quality Improvement in Data Governance: Algorithms and Case Studies,Huang,2025,10.1145/3762249.3762293,Excluded at title and abstract,EC1,accounting data governance
+81,ACM,Artificial Intelligence Regulation: a framework for governance,de Almeida,2021,10.1007/s10676-021-09593-z,Excluded at title and abstract,EC1,AI regulation
+83,ACM,Agile Transformation Challenges and Solutions in Bureaucratic Government: A Systematic Literature Review,Dwi Harfianto,2022,10.1145/3512676.3512679,Included,,
+85,ACM,Succeeding with Agile: Software Development Using Scrum,Cohn,2009,,Not retrieved,EC5,full text not obtained
+86,ACM,Examining the Collaboration Framework for Achieving Government Performance: A Qualitative Case Study on Digital Transformation.,Mian,2025,10.1145/3734696,Excluded at title and abstract,EC1,collaborative governance in government
+88,ACM,Agile incident response (AIR): Improving the incident response process in healthcare,He,2022,10.1016/j.ijinfomgt.2021.102435,Excluded at title and abstract,EC1,incident response
+90,ACM; Scopus,Beyond Vendor Lock-In: Hybrid EVM-based Event-Driven Architecture for Cross-Organization Collaboration: Trade-Offs DevOps Can Make: Cloud-Based Serverless vs Ethereum Serverless Contracts,Karmaker S.,2026,10.1145/3786157.3788572,Excluded at title and abstract,EC1,serverless architecture
+92,ACM,Tailoring for agile methodologies: a framework for sustaining quality and productivity,Uikey,2016,10.1504/ijbis.2016.080216,Not retrieved,EC5,full text not obtained
+94,ACM; Scopus,Governance of an agile software project,Talby D.,2009,10.1109/sdg.2009.5071336,Included,,
+96,ACM,The Security Intention Meeting Series as a way to increase visibility of software security decisions in agile development projects,T\ondel,2019,10.1145/3339252.3340337,Included,,
+98,ACM,How product owner teams scale agile methods to large distributed enterprises,Bass,2015,10.1007/s10664-014-9322-z,Excluded at title and abstract,EC2,product owner scaling without governance
+100,ACM; Scopus,"A framework to support the evaluation, adoption and improvement of agile methods in practice",Qumer A.,2008,10.1016/j.jss.2007.12.806,Not retrieved,EC5,full text not obtained
+102,ACM,Case Study of Agile Security Engineering: Building Identity Management for a Government Agency,Rindell,2017,10.4018/ijsse.2017010103,Not retrieved,EC5,full text not obtained
+104,ACM; IEEE,"Ahaa --agile, hybrid assessment method for automotive, safety critical smes",F. McCaffery,2008,10.1145/1368088.1368164,Included,,
+106,ACM,Investigating the role of Product Owner in Scrum teams: Differentiation between organisational and individual impacts and opportunities,Kadenic,2023,10.1016/j.jss.2023.111841,Excluded at title and abstract,EC2,product owner role
+108,ACM; IEEE; Scopus,"Agility at scale: Economic governance, measured improvement, and disciplined delivery",Brown A.W.,2013,10.1109/icse.2013.6606636,Included,,
+109,ACM,Integrating usability work into a large inter-organisational agile development project,Wale-Kolade,2015,10.1016/j.jss.2014.10.036,Excluded at title and abstract,EC2,usability integration
+111,ACM,Agile Project Management in Large Scale Digital Transformation Projects in Government and Public Sector: a Case Study of DILRMP Project,Nerurkar,2017,10.1145/3047273.3047355,Excluded at full text,EC3,"Two-page paper on agile project management for a government data digitisation programme. Speculative, thin detail, no governance or control evidence."
+113,ACM,‘Modern talking’: Narratives of agile by German public sector employees,"K\""uhler",2024,10.3233/ip-230059,Excluded at title and abstract,EC2,perceptions of agile
+115,ACM,Large-Scale Offshore Agile Tailoring: Exploring Product and Service Organisations,Bass,2016,10.1145/2962695.2962703,Included,,
+117,ACM,Agile policy development for digital government: an exploratory case study,Parcell,2013,10.1145/2479724.2479731,Excluded at title and abstract,EC1,policy making
+119,ACM,Collaborative agile learning in online environments,Noguera,2018,10.1016/j.compedu.2017.09.008,Excluded at title and abstract,EC1,education
+121,ACM,Agile system development methodologies usage and acceptance in South African banking firms: an exploratory analysis,Mudarikwa,2018,10.1145/3278681.3278711,Excluded at title and abstract,EC2,adoption of agile in banks
+123,ACM,Agile development: issues and avenues requiring a substantial enhancement of the business perspective in large projects,Ktata,2009,10.1145/1557626.1557636,Excluded at title and abstract,EC2,business perspective in agile
+125,ACM,"Building the Agile Enterprise: With SOA, BPM and MBM",Cummins,2008,,Excluded at title and abstract,EC1,enterprise architecture
+126,ACM,Business processes in the agile organisation: a socio-technical perspective,Crick,2017,10.1007/s10270-015-0506-9,Excluded at title and abstract,EC1,business process ontology
+128,ACM; IEEE; Scopus,Establishing an agile portfolio to align IT investments with business needs,Thomas J.C.,2008,10.1109/agile.2008.29,Included,,
+130,ACM; IEEE,"Formalizing agility, part 2: how an agile organization embraced the CMMI",S. W. Baker,2006,10.1109/agile.2006.30,Included,,
+132,ACM,The Impact of Regulatory Compliance on Agile Software Processes with a Focus on the FDA Guidelines for Medical Device Software,Mehrfard,2011,10.4018/jismd.2011040104,Not retrieved,EC5,full text not obtained
+134,ACM,Developing a framework for evaluating service oriented architecture governance (SOAG),Hassanzadeh,2011,10.1016/j.knosys.2011.02.012,Excluded at title and abstract,EC1,SOA governance
+136,ACM,Analysis of DILRMP Project: Identifying the Applicability of Agile Project Management for Digital Transformation Projects in Government and Public Sector,Nerurkar,2017,10.1145/3055219.3055242,Excluded at full text,EC1,"Agile project management argued for a government data conversion and scanning programme, not software development. Governance only incidental."
+138,ACM,Towards a framework for understanding the relationships between classical software engineering and agile methodologies,Jiang,2008,10.1145/1370143.1370146,Excluded at full text,EC3,"Conceptual early-stage framework (CHAPL) on classical versus agile methods. No findings, answers deferred to future work, no governance evidence."
+140,ACM,A replicated study on correlating agile team velocity measured in function and story points,Huijgens,2014,10.1145/2593868.2593874,Excluded at title and abstract,EC2,velocity measurement
+142,ACM,Web accessibility testing for Singapore government e-services,Lim,2020,10.1145/3371300.3383353,Excluded at title and abstract,EC1,accessibility testing
+144,ACM,Keeping user centred design (UCD) alive and well in your organisation: taking an agile approach,Raison,2013,10.1007/978-3-642-39229-0_61,Excluded at title and abstract,EC1,user centred design
+146,ACM,Going Concerns: The Governance of Interorganizational Coordination Hubs,Markus,2012,10.2753/mis0742-1222280407,Excluded at title and abstract,EC1,interorganizational hubs
+148,ACM,Developing SOA-enabled service agility capabilities: case studies in services industry,,2018,,Excluded at title and abstract,EC1,SOA agility
+149,ACM,Designing a ‘concept of operations’ architecture for next-generation multi-organisational service networks,Harrington,2016,10.1007/s00146-016-0664-5,Excluded at title and abstract,EC1,service network architecture
+151,ACM,Systems Administration in Ontology-Based Applications: The Case of Citizen Relationship Management,Alexandrova,2016,10.4018/ijpada.2016040103,Excluded at title and abstract,EC1,ontology application
+153,ACM,Knowledge acquisition from sources of law in public administration,Boer,2010,,Excluded at title and abstract,EC1,knowledge acquisition from law
+154,Scopus,Agility matters! Agile mechanisms in IT governance and their impact on firm performance,Vejseli S.,2020,,Not retrieved,EC5,full text not obtained
+155,Scopus,A Framework for Early Cyber Risk Assessment in Agile IT Development Initiatives Within the Chilean Financial Sector,Vázquez J.N.,2027,10.1007/978-3-032-42785-4_33,Not retrieved,EC5,full text not obtained
+157,Scopus,An innovative measurement programme for agile governance,Poligadu A.,2014,10.1504/ijasm.2014.059153,Not retrieved,EC5,full text not obtained
+159,Scopus,"ESG-Aligned Governance in Software-Driven Business Projects: Strategic Integration of Sustainability, Risk, and Stakeholder Management",Bahri M.I.,2025,10.4018/979-8-3373-4652-6.ch009,Not retrieved,EC5,full text not obtained
+161,Scopus,Important considerations for agile software development methods governance,Gandomani T.J.,2013,,Not retrieved,EC5,full text not obtained
+162,Scopus,Hybrid Fuzzy MCDM for Process-Aware Optimization of Agile Scaling in Industrial Software Projects,Atoum I.,2026,10.3390/pr14020232,Included,,
+164,Scopus,Heterogeneous hybrid governance mechanisms of information technology and contract in supply chain quality management,Cheng Z.,2024,10.1002/mde.4073,Excluded at title and abstract,EC1,supply chain governance
+166,IEEE; Scopus,Validation of a Governance Framework Supporting Security Controls across Emerging Systems,Sinan M.,2025,10.1109/trustcom66490.2025.00362,Included,,
+168,Scopus,A FRAMEWORK OF PROJECT GOVERNANCE FOR ELECTRONIC ADMINISTRATION IMPLANTATION; [MARCO DE GOBERNANZA DE PROYECTOS PARA LA IMPLANTACIÓN DE LA ADMINISTRACIÓN ELECTRÓNICA],Baquero Pérez P.J.,2019,,Excluded at title and abstract,EC1,e-administration project governance
+169,Scopus,Implementing Lean-Agile Principles in Data Programme,Haidabrus B.,2026,10.1007/978-3-032-07144-6_13,Excluded at title and abstract,EC2,lean-agile in data programme
+171,Scopus,Analytical evaluation of agile success factors influencing quality in software industry,Srivastava A.,2020,10.1007/s13198-020-00966-z,Excluded at title and abstract,EC2,agile success factors
+173,Scopus,A study of agile adoption in project management with reference to issues and concern across various industries,Singh H.,2019,,Not retrieved,EC5,full text not obtained
+174,IEEE; Scopus,Case Study of security development in an agile environment: Building identity management for a government agency,Rindell K.,2016,10.1109/ares.2016.45,Included,,
+176,Scopus,An Agile and Collaborative Framework for Effective Governance to Enhance Management in Large-Scale Enterprise Business Systems: The Case of Apple Inc,Chikhale M.M.,2015,10.1007/s40171-015-0098-9,Excluded at full text,EC1,"Enterprise-level agile and collaborative governance framework for Apple. Concerns business systems management, not software development methods."
+178,Scopus,"The impact of organization, project and governance variables on software quality and project success",Abbas N.,2010,10.1109/agile.2010.16,Not retrieved,EC5,full text not obtained
+180,Scopus,Governance of Software Development: The Transition to Agile Scenario,Dubinsky Y.,2009,10.4018/978-1-60566-060-8.ch023,Not retrieved,EC5,full text not obtained
+182,Scopus,Adopting agile in government: a comparative case study,Neumann O.,2024,10.1080/14719037.2024.2354776,Excluded at title and abstract,EC2,agile in government institutional study
+185,IEEE; Scopus,Agile Governance Guidelines for Software Development SMEs,Henriquez V.,2021,10.23919/cisti52073.2021.9476224,Included,,
+187,Scopus,Evaluation of a Maturity Model for Agile Governance in ICT using Focus Group; [Avaliação de um Modelo de Maturidade para Governança Ágil em TIC usando Focus Group],de Almeida Neto H.R.,2015,,Excluded at title and abstract,EC4,duplicate of uid 78
+188,Scopus,"Agile software development challenges in implementation and adoption: Focusing on large and distributed settings - past experiences, emergent topics",Razavi A.M.,2016,10.4018/978-1-4666-9858-1.ch010,Excluded at title and abstract,EC2,agile adoption challenges
+190,Scopus,Developing an Agile Cybersecurity Framework With Organizational Culture Approach Using Q Methodology,Handri E.Y.,2024,10.1109/access.2024.3432160,Excluded at title and abstract,EC1,cybersecurity framework
+192,Scopus,Causal explanation in the coordinating process: A critical realist case study of federated it governance structures,Williams C.K.,2013,10.25300/misq/2013/37.3.12,Excluded at title and abstract,EC1,federated IT governance
+194,Scopus,IT governance mechanisms for Devops teams – How incumbent companies achieve competitive advantages,Wiedemann A.,2018,,Not retrieved,EC5,full text not obtained
+195,Scopus,Using agile methodologies for adopting COBIT,Amorim A.C.,2021,10.1016/j.is.2020.101496,Included,,
+197,Scopus,Applying governance principles to improve agile project success,Louis V.W.,2016,,Not retrieved,EC5,full text not obtained
+198,Scopus,Scalable Agile Framework for Execution in AI for Medical AI Ethics Policy Design in Small- and Medium-Sized Enterprises,Nemteanu I.,2026,10.2196/80028,Not retrieved,EC5,"file unusable (wrong paper, truncated or abstract only)"
+200,IEEE; Scopus,A DMAIC-Based Engineering Method for Agile-Lean Tailoring in DO-178C Software Verification,Rhouas I.,2026,10.1109/access.2026.3729359,Not retrieved,EC5,full text not obtained
+202,Scopus,IT governance and its agile dimensions: Exploratory research in the banking sector,Vejseli S.,2019,,Not retrieved,EC5,full text not obtained
+204,Scopus,A Security Framework and Hybrid Access Control Model for a DEMO-Based Low-Code Platform,Silveiro E.,2026,10.5220/0014983000004015,Excluded at title and abstract,EC1,low-code access control
+206,IEEE; Scopus,Scaling agile on large enterprise level - Systematic bundling and application of state of the art approaches for lasting agile transitions,Poth A.,2019,10.15439/2019f150,Included,,
+208,Scopus,AgileAgent-Orch: Governance-Aware Agentic Repository Migration within Scaled Agile AWS Pipelines,Ganesh Penumarthi S.V.,2026,10.1109/iciice69672.2026.11565314,Not retrieved,EC5,full text not obtained
+210,Scopus,Accelerating application delivery in a hybrid world,Weir J.,2018,,Not retrieved,EC5,full text not obtained
+211,Scopus,Hybrid methodologies in the new space era: A new frontier for space project management in Mexico,Contreras Lima S.,2026,10.1016/j.jsse.2026.08.008,Included,,
+213,Scopus,"Software Processes and Life Cycle Models: An Introduction to Modelling, Using and Managing Agile, Plan-Driven and Hybrid Processes",Kneuper R.,2018,10.1007/978-3-319-98845-0,Not retrieved,EC5,"file unusable (wrong paper, truncated or abstract only)"
+215,Scopus,Aligning codependent Scrum teams to enable fast business value delivery: A governance framework and set of intervention actions,Vlietland J.,2016,10.1016/j.jss.2015.11.010,Not retrieved,EC5,full text not obtained
+217,Scopus,"A HYBRID PROJECT PORTFOLIO MANAGEMENT FRAMEWORK FOR GREEN SCIENCE INITIATIVES IN THE PUBLIC SECTOR ""A hybrid project portfolio management framework for green science initiatives""",Chabior M.,2025,10.5593/sgem2025v/4.2/s20.67,Not retrieved,EC5,full text not obtained
+219,Scopus,Artificial intelligence in agile IT project management: A SWOT analysis,Canlas C.L.M.,2026,10.12821/ijispm140303,Excluded at title and abstract,EC2,AI in agile management
+221,Scopus,Digital governance mechanisms and principles that enable agile responses in dynamic competitive environments,Vaia G.,2022,10.1080/0960085x.2022.2078743,Excluded at title and abstract,EC1,digital governance
+223,IEEE; Scopus,"A non-invasive approach to trace architecture design, requirements specification and agile artifacts",Antonino P.O.,2014,10.1109/aswec.2014.30,Included,,
+225,Scopus,The Art of Agile Practice: A Composite Approach for Projects and Organizations,Unhelkar B.,2016,10.1201/b13085,Not retrieved,EC5,full text not obtained
+228,Scopus,Towards agility in IT governance frameworks,Vejseli S.,2018,10.1007/978-3-319-93931-5_6,Excluded at full text,EC1,Interview study on agility in enterprise IT governance frameworks in banking; not about software development methods.
+230,IEEE; Scopus,Inventory Management System for Self-Governance of a Poultry Slaughterhouse,Ramadhan A.,2023,10.1109/icodsa58501.2023.10276894,Excluded at title and abstract,EC1,inventory system
+232,Scopus,Scaling Agile Company-Wide: The Organizational Challenge of Combining Agile-Scaling Frameworks and Enterprise Architecture in Service Companies,Van Wessel R.M.,2022,10.1109/tem.2021.3128278,Not retrieved,EC5,full text not obtained
+234,Scopus,Identifying the constructs and agile capabilities of data governance and data management: A review of the literature,Lillie T.,2019,10.1007/978-3-030-11235-6_20,Excluded at title and abstract,EC1,data governance
+236,Scopus,Human–AI Collaboration for Scaling Agile Regression Testing: An Agentic-AI Teammate from Manual to Automated Testing,El Outmani M.,2027,10.1007/978-3-032-39205-3_9,Excluded at title and abstract,EC2,regression testing
+238,Scopus,A study on the practical logic and promotion path of agile governance of distorted health information on the internet: A review,Xiaowen Y.,2025,10.1097/md.0000000000041897,Excluded at title and abstract,EC1,health information governance
+240,Scopus,Agile governance theory: operationalization,Luna A.J.H.O.,2020,10.1007/s11334-019-00345-3,Excluded at full text,EC1,"Organisation-level agile governance theory operationalisation; software development governance only as background, no software development method described or evaluated."
+242,Scopus,Empirical Investigation of Practitioners’ Perception of Agile Methodologies in Software Projects in Public Sector Agencies,Bashir A.,2027,10.1007/978-3-032-30942-6_24,Excluded at title and abstract,EC2,perception of agile
+244,Scopus,The Influence of Key Ambidextrous IT Governance Mechanisms on Digital Transformation and Organizational Performance in the Indonesian Banking and Insurance Industry,Mulyana R.,2024,,Excluded at title and abstract,EC1,digital transformation governance
+245,Scopus,The agile strategies in IT governance: Towards a framework of agile IT governance in the banking industry,Vejseli S.,2018,,Not retrieved,EC5,full text not obtained
+246,Scopus,Bridging Minds: How Agile Principles Foster Interdisciplinary Collaboration in Medical Data Science,Chnok H.,2027,10.1007/978-3-032-30563-3_43,Excluded at title and abstract,EC1,interdisciplinary collaboration
+248,Scopus,The Agile PMO Paradox: Embracing DevOps in the UAE,Peerzada I.,2025,10.3390/software4040024,Not retrieved,EC5,full text not obtained
+250,Scopus,Enterprise IT governance and its impact on agile software development project success,Awais M.,2018,,Not retrieved,EC5,full text not obtained
+251,Scopus,Hybrid FAHP and TOPSIS Approach to Evaluate and Select a Project Management Office Framework in the Saudi Arabian Airport Industry,Alwheepy M.,2026,10.1007/978-981-92-2743-3_10,Excluded at title and abstract,EC1,PMO framework selection
+253,Scopus,IT governance in scaling agile frameworks,Horlach B.,2018,,Not retrieved,EC5,full text not obtained
+254,Scopus,"Architecture and Patterns for IT Service Management, Resource Planning, and Governance: Making Shoes for the Cobbler's Children",Betz C.T.,2011,10.1016/c2010-0-65839-1,Excluded at title and abstract,EC2,ITSM book
+256,Scopus,A case Study of SME web application development via agile methods,Clutterbuck P.,2008,,Excluded at title and abstract,EC2,"agile SME web case, no governance"
+257,Scopus,Governance of mixed agile/traditional digital transformation programs,Kiselev C.,2020,,Not retrieved,EC5,full text not obtained
+258,Scopus,Balancing Autonomy and Control: An Adaptive Approach for Security Governance in Large-Scale Agile Development,Nägele S.,2024,10.5220/0012605000003690,Not retrieved,EC5,full text not obtained
+260,Scopus,Adaptable management systems implementation for the governance: A case study of Cloud Computing,Durrani U.,2013,,Excluded at title and abstract,EC1,cloud governance
+261,Scopus,Integrating Large Language Models into agile software development: An empirical study of small and medium-sized enterprises,Irfan F.,2027,10.1016/j.jss.2026.113182,Excluded at title and abstract,EC2,LLM in agile
+263,IEEE; Scopus,The Current State of Security Governance and Compliance in Large-Scale Agile Development: A Systematic Literature Review and Interview Study,Nägele S.,2023,10.1109/cbi58679.2023.10187439,Included,,
+265,Scopus,Agile project and portfolio management: a systematic literature review,Batista F.,2022,10.1504/ijpmb.2022.123742,Not retrieved,EC5,full text not obtained
+267,Scopus,GAME: Governance for Agile management of enterprises a management model for agile governance,De O'Luna A.J.H.,2013,10.1109/icgsew.2013.20,Not retrieved,EC5,full text not obtained
+269,Scopus,Risk and governance considerations in cloud era,Shalan M.A.,2016,10.4018/978-1-5225-0759-8.ch016,Excluded at title and abstract,EC1,cloud risk
+271,Scopus,Agile Transformation In Large Healthcare IT Programs,Muthuramalingam S.,2026,10.51483/ijaiml.6.6s.2026.86-93,Included,,
+273,Scopus,Modern software challenges: Innovations in data governance and devsecops,Kose B.O.,2025,10.4018/979-8-3373-0365-9.ch006,Not retrieved,EC5,full text not obtained
+275,Scopus,Governance arrangements for agile projects,Nyandongo K.M.,2019,,Not retrieved,EC5,full text not obtained
+276,Scopus,Agility meets compliance: The convergence of data governance and devsecops,Kose B.O.,2025,10.4018/979-8-3373-0365-9.ch007,Not retrieved,EC5,full text not obtained
+278,Scopus,AGILE: An iron fist in a velvet glove,Burlereaux M.,2013,,Not retrieved,EC5,full text not obtained
+279,Scopus,Identifying the relevant project management tools in implementation of e-governance projects - Journey from traditional to agile,Chandrachooodan G.,2023,10.1063/5.0119802,Excluded at title and abstract,EC1,e-governance PM tools
+281,Scopus,"A Multilayer Integrated Framework for Continuous Third-Party Cyber Risk Governance: Multi-Signal Fusion of Security Ratings, Threat Intelligence, and Control Maturity",Mohamed A.A.K.,2026,10.1109/imsa70415.2026.11700371,Excluded at title and abstract,EC1,third-party cyber risk
+283,Scopus,"Correction to: Agile meets quantum: a novel genetic algorithm model for predicting the success of quantum software development project (Automated Software Engineering, (2024), 31, 1, (34), 10.1007/s10515-024-00434-z)",Khan A.A.,2025,10.1007/s10515-024-00474-5,Excluded at title and abstract,EC1,correction notice
+285,Scopus,Impact of lean software development into agile process model with integration testing prior to unit testing,Shahabuddin S.M.,2017,,Excluded at title and abstract,EC2,integration testing
+286,Scopus,Aligning strategic-driven governance of business IT services with their agile development: A conceptual modeling-based approach,Tsilionis K.,2020,10.4018/978-1-7998-4165-4.ch012,Not retrieved,EC5,full text not obtained
+288,Scopus,Policy-Driven Shift-Left Security for Hybrid OpenShift CI/CD Pipelines,Jaiswal N.,2026,10.1109/icaiset66439.2026.11541712,Included,,
+290,Scopus,A systematic literature review of agile and maturity model research,Henriques V.,2017,10.28945/3666,Included,,
+292,Scopus,Agile testing practices in software quality: State of the art review,Gil C.,2016,,Excluded at title and abstract,EC2,agile testing
+293,Scopus,"Managing agile: Strategy, implementation, organisation and people",Moran A.,2015,10.1007/978-3-319-16262-1,Included,,
+295,Scopus,The governance paradox: how sharing economy platforms redistribute risks for providers and consumers,Moorhouse M.,2026,10.1016/j.jbusres.2026.116391,Excluded at title and abstract,EC1,sharing economy
+297,Scopus,Investigating the Current State of Security in Large-Scale Agile Development,Nägele S.,2022,10.1007/978-3-031-08169-9_13,Included,,
+300,Scopus,Digital transformation: It governance in the agile environment a study case of Indonesia high regulated company,Indriasari E.,2020,,Not retrieved,EC5,full text not obtained
+301,Scopus,Data-Driven Development in Public Sector: How Agile Product Teams Maneuver Data Privacy Regulations,Barbala A.,2023,10.1007/978-3-031-33976-9_11,Included,,
+303,Scopus,Closed-Loop Agile Development Delivers Efficiency and Compliance in Industry 4.0 in the Regulated Sector,Bhattacharya K.,2023,10.1007/978-981-99-0428-0_97,Included,,
+306,Scopus,Generative AI adoption and agile management systems: insights from HR managers,Dey C.,2026,10.1108/mrjiam-01-2026-1905,Excluded at title and abstract,EC1,HR GenAI
+308,Scopus,Reconciling agile frameworks with IT sourcing through an IT sourcing dimensions map and structured decision-making,Amiri F.,2021,10.1007/s10257-021-00534-3,Excluded at full text,EC1,"Studies IT sourcing strategy and decisions; agile frameworks are context, no software development method is described or evaluated."
+310,Scopus,Integration testing prior to unit testing: A paradigm shift in object oriented software testing of agile software engineering,Shahabuddin S.M.,2016,10.17485/ijst/2016/v9i20/91223,Excluded at title and abstract,EC2,integration testing
+313,Scopus,Impact and Implications of Generative AI for Enterprise Architects in Agile Environments: A Systematic Literature Review,Kooy S.J.,2026,10.1007/978-3-032-16234-2_4,Excluded at title and abstract,EC2,GenAI enterprise architects
+315,IEEE; Scopus,Using scrum for implementing IT governance with COBIT 5,Amorim A.C.,2018,10.1109/edoc.2018.00033,Included,,
+317,Scopus,Towards a governance framework for chains of Scrum teams,Vlietland J.,2015,10.1016/j.infsof.2014.08.008,Not retrieved,EC5,full text not obtained
+319,Scopus,"A Combined Framework for Agile Story Point Estimation Using AHP-Based Expert Weighting, Neutrosophic Z-Numbers, Bonferroni Aggregation, and XGBoost",Baysal M.E.,2026,10.3390/sym18091506,Excluded at title and abstract,EC1,story point estimation
+321,Scopus,Challenges for Agile Autonomous Team in Business Organization,Kaur G.,2021,10.1002/9781119711148.ch12,Excluded at title and abstract,EC2,agile autonomous teams
+323,Scopus,The EFIS Framework for Leveraging Agile Organizations Within Large Enterprises,Poth A.,2021,10.1007/978-3-030-88583-0_5,Included,,
+325,Scopus,Governance models for robotic process automation: The case of Nordea Bank,Kedziora D.,2020,10.1177/2043886920937022,Excluded at title and abstract,EC1,RPA governance
+327,Scopus,Assessing Team Security Maturity in Large-Scale Agile Development,Nägele S.,2024,,Not retrieved,EC5,full text not obtained
+328,Scopus,"A hybrid intelligent framework for risk prioritization in safety-critical public facilities: Integrating expert elicitation, network analysis, and explainable AI",Alogla A.,2026,10.1016/j.rineng.2026.112192,Excluded at title and abstract,EC1,risk prioritization
+330,Scopus,One size fits all? the contingent role of centrality in it network governance,Trang S.T.-N.,2014,,Excluded at title and abstract,EC1,IT network governance
+331,Scopus,Navigating IT governance for resilient organizations,Maleh Y.,2024,10.4018/979-8-3693-3431-7,Not retrieved,EC5,full text not obtained
+333,Scopus,A different perspective for an Adaptive IT Governance Model; [Una perspectiva diferente para un modelo de gobierno de TI Adaptativo],Ortega J.A.,2021,10.23919/cisti52073.2021.9476408,Not retrieved,EC5,full text not obtained
+335,Scopus,MAISTRO: Towards an Agile Methodology for AI System Development Projects,Petrin N.S.M.,2025,10.3390/app15052628,Included,,
+337,Scopus,Evaluating a maturity model for agile governance in information and communication technology with survey based on expert opinion,De Almeida Neto H.R.,2015,,Not retrieved,EC5,full text not obtained
+338,Scopus,Lean–Agile Product Development in FDA Relevant and Regulated Medical Device Contexts,Bello A.A.,2026,10.1007/s43441-026-01048-1,Not retrieved,EC5,full text not obtained
+340,IEEE; Scopus,Implementations of service oriented architecture and agile software development: What works and what are the challenges?,Schramm M.,2016,10.1109/rcis.2016.7549345,Excluded at title and abstract,EC2,SOA and agile
+342,Scopus,Challenges in agile security engineering: A case study,Rindell K.,2019,10.4018/978-1-5225-6313-6.ch012,Not retrieved,EC5,full text not obtained
+344,IEEE,Agile Practices for the Global Teaming Model,J. Noll,2016,10.1109/icgsew.2016.20,Included,,
+346,IEEE,An Agile Development Team's Quest for CMMI® Maturity Level 5,S. Cohan,2009,10.1109/agile.2009.24,Included,,
+348,IEEE,An agile strategy for implementing CMMI project management practices in software organizations,F. Santana Furtado Soares,2015,10.1109/cisti.2015.7170402,Included,,
+350,IEEE,"Network Administration, and Problem Management in Community Internet Networks Through the Agile Scrum and ITIL V4 Best Practices",G. F. H. Rachez,2025,10.1109/temsconlatam65810.2025.11238955,Excluded at title and abstract,EC1,community network admin
+352,IEEE,"The projection of the specific practices of the third level of CMMI model in agile methods: Scrum, XP and Kanban",Z. Bougroun,2014,10.1109/cist.2014.7016614,Included,,
+354,IEEE,Towards Agile Yet Regulatory-Compliant Development of Medical Software,V. Stirbu,2018,10.1109/issrew.2018.00027,Included,,
+356,IEEE,Software Quality Assurance Practices Towards Waterfall and Agile Information Systems Projects of BOI Registered Software Companies in Sri Lanka,A. L. C. D. Pathiraja,2024,10.1109/icitr64794.2024.10857716,Excluded at full text,EC3,"Survey on SQA practice factors for waterfall and agile; practices only listed, little substantive evidence on governance or control mechanisms."
+358,IEEE,IEEE Draft Standard for Framework and Definitions for Blockchain Governance,nan,2023,,Excluded at title and abstract,EC1,blockchain governance standard
+359,IEEE,Using PRINCE2 in the Development of Financial Monitoring Systems,A. Yessengeldina,2026,10.1109/iccsdfai70505.2026.11648026,Not retrieved,EC5,full text not obtained
+361,IEEE,Towards Continuous Security Compliance in Agile Software Development at Scale,F. Moyon,2018,,Included,,
+362,IEEE,Mature Agile with a Twist of CMMI,C. R. Jakobsen,2008,10.1109/agile.2008.10,Included,,
+364,IEEE,Software Development Practice for FDA-Compliant Medical Devices,W. Lin,2009,10.1109/cso.2009.191,Included,,
+366,IEEE,AgileSafe - a method of introducing agile practices into safety-critical software development processes,K. Łukasiewicz,2016,,Included,,
+367,IEEE,The Confidence of Agile Assessment Methods in the Context of Software Process Improvement,C. Santana,2011,10.1109/agile.2011.38,Excluded at full text,EC2,Doctoral-style research proposal on agile assessment scoring methods and ROI; no results and no governance or compliance evidence.
+369,IEEE,MyBoeingFleet and Agile Software Development,J. Fecarotta,2008,10.1109/agile.2008.72,Included,,
+371,IEEE,Lightweight Traceability for the Agile Architect,S. Gayer,2016,10.1109/mc.2016.150,Included,,
+373,IEEE,Towards Secure Agile Software Development Process: A Practice-Based Model,A. A. Ardo,2022,10.1109/seaa56994.2022.00031,Included,,
+375,IEEE,Harmonizing IT Frameworks and Agile Methods: Challenges and Solutions for the case of COBIT and Scrum,N. Ozkan,2020,10.15439/2020f47,Included,,
+377,IEEE,Improving the Quality of Requirements Engineering Process in Software Development with Agile Methods: a Case Study Telemedicine Startup XYZ,A. S. Wibawa,2021,10.1109/icadeis52521.2021.9701962,Excluded at title and abstract,EC2,requirements quality in Scrum
+379,IEEE,Platform-Centric Agile Transformation: Bridging Business Modularity with Federated Data Governance,W. -J. Wang,2025,10.1109/iccbe65177.2025.11256145,Included,,
+381,IEEE,"A Hybrid Framework for Agile Discovery: Contextualizing PMBOK, Scrum, and Lean Practices in Digital Product Firms",J. R. Portella-Alamo,2025,10.1109/bcc63751.2025.11725542,Not retrieved,EC5,full text not obtained
+383,IEEE,Bluejay: A Cross-Tooling Audit Framework For Agile Software Teams,C. García,2021,10.1109/icse-seet52601.2021.00038,Included,,
+385,IEEE,AGILEUX Model: Towards a Reference Model on Integrating UX in Developing Software Using Agile Methodologies,A. L. Peres,2014,10.1109/agile.2014.15,Included,,
+387,IEEE,Enhancing Extreme Programming (XP) Adoption Through SAMAM: A Scalable Agile Maturity Assessment Model Based on Industry Best Practices,M. F. Abrar,2025,10.1109/access.2025.3574147,Excluded at full text,EC2,"XP adoption maturity model built on barriers; governance, audit or compliance appear only in passing."
+389,IEEE,Stretching agile to fit CMMI level 3 - the story of creating MSF for CMMI/spl reg/ process improvement at Microsoft corporation,D. J. Anderson,2005,10.1109/adc.2005.42,Included,,
+391,IEEE,Standards compliance helps value creation in agile projects,Z. Bakalova,2014,10.1109/rcis.2014.6861054,Included,,
+393,IEEE,Security Compliance in Agile Software Development: A Systematic Mapping Study,F. Moyón,2020,10.1109/seaa51224.2020.00073,Included,,
+395,IEEE,Information Technology (IT) Governance Framework with Artificial Neural Network and Balance Scorecard to Improve the Success Rate of Software Projects,M. M. Antony Ranesh,2022,10.1109/iceca55336.2022.10009299,Excluded at title and abstract,EC1,IT governance neural network
+397,IEEE,Proposal and Implementation of ITIL best Practices for Incident Management at the Faculty of Computer Sciences of the Technical University of Manabí,M. del Rosario Cruz Felipe,2025,10.1109/icecer65523.2025.11401375,Excluded at title and abstract,EC1,ITIL incident management
+399,IEEE,An Agile Compliance Framework for the European Cooperation for Space Standardization,M. K. S. Al-Mhdawi,2023,10.1109/aero55745.2023.10115917,Included,,
+401,IEEE,Balancing Agility and Compliance: Application of AHP Method in Game Theory for Regulatory Airborne Software Development,I. Rhouas,2025,10.1109/sita67914.2025.11273509,Included,,
+403,IEEE,Illusion of Agile Scaling: Large-Scale Scrum and Scaled Agile Framework Insights from Two Swedish Companies,M. O. Ahmad,2025,10.1109/mitp.2025.3620030,Included,,
+405,IEEE,Evaluating Business As Usual activities between Agile and Information Technology Infrastructure Library (A-ITIL): Industry practitioners’ point of view,A. Peliarachchi,2023,10.1109/scse59836.2023.10215034,Excluded at full text,EC2,"Survey-based conceptual Agile-ITIL model for BAU operations; ITIL SLAs and tool integration, no substantive governance, audit or compliance evidence."
+407,IEEE,Scalable Data Governance Through Engineering-Driven Quality and Consistency Control,G. K. Pamula,2026,10.1109/icaic67076.2026.11395829,Excluded at title and abstract,EC1,data governance
+409,IEEE,A Systematic Literature Review for the retrieving and summarizing of Security Related Issues and Risks in Agile Software Engineering Approach,S. Bibi,2025,10.1109/icca66035.2025.11430964,Excluded at full text,EC2,"SLR of security issues in agile; security risks and techniques, compliance and governance only in keywords, no control evidence."
+411,IEEE,Specifics of the Project Management Approach for Economics and Healthcare,J. Jech,2025,10.1109/zinc65316.2025.11103556,Excluded at full text,EC1,"Generic project management overview for economics and healthcare, not software development methods; regulation mentioned in passing."
+413,IEEE,Speculation of CMMI in agile methodology,S. K. Aggarwal,2014,10.1109/icacci.2014.6968220,Excluded at full text,EC3,"Short conceptual CMMI-in-agile proposal; vague, steps not explained, thin unquantified case; insufficient detail for evidence."
+415,IEEE,CompliancePal: A Tool for Supporting Practical Agile and Regulatory-Compliant Development of Medical Software,V. Stirbu,2020,10.1109/icsa-c50368.2020.00035,Included,,
+417,IEEE,Scrum4DO178C: An Agile Process to Enhance Aerospace Software Development for DO-178C Compliance—A Case Study at Criticality Level A,J. Eduardo Ferreira Ribeiro,2025,10.1109/access.2025.3559803,Included,,
+419,IEEE,Embedded agile project by the numbers with newbies,N. Van Schooenderwoert,2006,10.1109/agile.2006.24,Excluded at title and abstract,EC2,embedded agile newbies
+421,IEEE,A Reference Model for Agile Quality Assurance: Combining Agile Methodologies and Maturity Models,F. S. Silva,2014,10.1109/quatic.2014.25,Included,,
+423,IEEE,AGILE CMMI from SMEs perspective,A. Omran,2008,10.1109/ictta.2008.4530352,Included,,
+425,IEEE,Security Challenges Review in Agile and DevOps Practices,S. Afaneh,2023,10.1109/icit58056.2023.10226018,Excluded at full text,EC2,"Generic review of security challenges in agile/DevOps; compliance only in bullet lists, no substantive governance or control evidence."
+427,IEEE,Definition of a Hybrid Measurement Process for the Models ISO/IEC 15504-ISO/IEC 12207:2008 and CMMI Dev 1.3 in SMEs,J. C. Ruiz,2011,10.1109/cerma.2011.74,Excluded at title and abstract,EC1,measurement process
+429,IEEE,Using Agile Story Points as an Estimation Technique in CMMI Organizations,A. E. D. Hamouda,2014,10.1109/agile.2014.11,Excluded at title and abstract,EC2,story points CMMI
+431,IEEE,Green-Agile Maturity Model: An Evaluation Framework for Global Software Development Vendors,N. Rashid,2021,10.1109/access.2021.3079194,Excluded at full text,EC2,"Green-agile maturity model for GSD vendors; agility evidence but no governance, compliance or auditability content."
+433,IEEE,How Agile Are you? Discussing Maturity Levels of Agile Maturity Models,K. Vasylieva,2023,10.1109/seaa60479.2023.00049,Excluded at full text,EC2,"SLR of agile maturity model levels; agility only, governance or compliance mentioned in passing in the introduction."
+435,IEEE,Agile software development requires an agile approach for computer system validation of clinical trials software products,W. Kuchinke,2014,,Excluded at title and abstract,EC1,clinical trial validation
+436,IEEE,Data Engineering Best Practices: Architect robust and cost-effective data solutions in the cloud era,R. J. Schiller,2024,,Excluded at title and abstract,EC1,data engineering book
+437,IEEE,Balancing agility and discipline: evaluating and integrating agile and plan-driven methods,B. Boehm,2004,10.1109/icse.2004.1317503,Not retrieved,EC5,full text not obtained
+439,IEEE,"Impact of Integrating Lean, Agile, and DevOps with ITIL4 Framework for Modern IT Service Management",Y. Al-Ashmoery,2024,10.1109/iceti63946.2024.10777262,Included,,
+441,IEEE,"Minimizing Cost, Effort, and Implementation Complexity for Adopting Security Requirements in an Agile Development Process for Cyber‐Physical Systems",Z. A. Sheikh,2023,10.1002/9781119896838.ch6,Excluded at title and abstract,EC2,security requirements
+443,IEEE,Privacy Requirements Specification in Agile Software Development : RE’2021 Tutorial,M. Peixoto,2021,10.1109/re51729.2021.00080,Excluded at title and abstract,EC2,privacy requirements tutorial
+445,IEEE,Achieving Digital Transformation Using Hybrid Cloud: Design standardized next-generation applications for any infrastructure,V. Grover,2023,,Excluded at title and abstract,EC1,hybrid cloud book
+446,IEEE,"A Systematic Literature Review of the Application of Agile Applied to Large-Scale, Safety-Critical, Cyber-Physical Systems",R. J. Yeman,2024,10.1109/icodse63307.2024.10829908,Included,,
+448,IEEE,Adapting Agile Methodology in a Document-Intensive Project Management,G. C. Pamuji,2024,10.1109/incitest64888.2024.11121506,Included,,
+450,IEEE,Extending the Agile Development Process to Develop Acceptably Secure Software,L. b. Othmane,2014,10.1109/tdsc.2014.2298011,Included,,
+452,IEEE,Scaling agile methods to regulated environments: An industry case study,B. Fitzgerald,2013,10.1109/icse.2013.6606635,Included,,
+454,IEEE,Agile Process Optimization: An Approach Using the CMMI and GQM,F. Rainho,2019,10.23919/cisti.2019.8760924,Excluded at full text,IC3,Not in English (IC3)
+456,IEEE,IT governance program and improvements in Brazilian small business: Viability and case study,D. A. M. Aguillar,2017,10.15439/2017f410,Included,,
+458,IEEE,Agile process tailoring and problem analysis (APTLY),F. Keenan,2004,10.1109/icse.2004.1317417,Not retrieved,EC5,full text not obtained
+460,IEEE,A Capstone Course on Agile Software Development Using Scrum,V. Mahnic,2012,10.1109/te.2011.2142311,Excluded at title and abstract,EC1,capstone course
+462,IEEE,Development of an Integrated Tax Management System Through an Agile Framework to Optimize Ceta's Technological Infrastructure,J. E. M. Garcia,2025,10.1109/coniiti68560.2025.11366211,Excluded at title and abstract,EC2,tax system agile case
+464,IEEE,A Comparative Analysis of the Agile and Traditional Software Development Processes Productivity,W. C. d. S. Carvalho,2011,10.1109/sccc.2011.11,Excluded at title and abstract,EC2,productivity comparison
+466,IEEE,Cloud Native Anti-Patterns: Avoiding Common Mistakes and Driving Success with Best Practices and Real-World Cases,G. Bachlmayr,2025,,Excluded at title and abstract,EC1,cloud native book
+467,IEEE,Migrating Agile Development into the Cloud Computing Environment,G. Mwansa,2014,10.1109/cloud.2014.113,Excluded at full text,EC2,"Conceptual cloud-migration framework for agile teams; compliance/governance only mentioned in passing, no governance evidence, no empirical data."
+469,IEEE,IntegracióN De Enfoques áGiles Para El Mejoramiento Continuo De Procesos De Software,E. Hernández–Agüero,2024,10.1109/cimps65195.2024.11095953,Excluded at full text,IC3,Not in English (IC3)
+471,IEEE,Formalizing agility: an agile organization's journey toward CMMI accreditation,S. W. Baker,2005,10.1109/adc.2005.27,Included,,
+473,IEEE,Agile methodology for spacecraft ground software development: A cultural shift,K. Wortman,2017,10.1109/aero.2017.7943886,Included,,
+475,IEEE,Updating CS capstone projects to incorporate new agile methodologies used in industry,D. Knudson,2011,10.1109/cseet.2011.5876122,Excluded at title and abstract,EC1,capstone
+477,IEEE,Agile User Story Builder: Transform Real-Time User Requirement Conversations into Well-Structured Agile User Stories,S. Sathsarani,2025,10.1109/icac69156.2025.11361440,Excluded at title and abstract,EC2,user story builder
+479,IEEE,Software Safety Analysis to Support ISO 26262-6 Compliance in Agile Development,H. Sandgren,2021,10.1109/ms.2020.3026145,Included,,
+481,IEEE,Agile with relation to Conflicts Theory,A. V. Chekmarev,2019,10.1109/itqmis.2019.8928406,Excluded at title and abstract,EC2,agile conflicts theory
+483,IEEE,Agile Teams’ Perception in Privacy Requirements Elicitation: LGPD’s compliance in Brazil,E. D. Canedo,2021,10.1109/re51729.2021.00013,Excluded at title and abstract,EC2,privacy elicitation LGPD
+485,IEEE,"The Chief AI Officer's Handbook: Master AI leadership with strategies to innovate, overcome challenges, and drive business growth",J. Anderson,2025,,Excluded at title and abstract,EC1,AI officer handbook
+486,IEEE,Costs of compliance: agile in an inelastic organization,J. J. Cunningham,2005,10.1109/adc.2005.18,Included,,
+488,IEEE,Business Continuity Management Leverages on ICT Agility: Employee Self Health Declaration (ESHD),S. Devi Karuppiah,2021,10.1109/isiea51897.2021.9509981,Excluded at title and abstract,EC1,business continuity
+490,IEEE,Agile methodologies applied in teaching-learning process in engineering: A case of study,S. Fernanda,2018,10.1109/educon.2018.8363366,Excluded at title and abstract,EC1,teaching
+492,IEEE,Lean-Agile Transformation for HV Cable Projects,S. Ali,2025,10.1109/isgtmiddleeast65737.2025.11314323,Excluded at title and abstract,EC1,cable projects
+494,IEEE,Getting Students to Think About How Agile Processes can be Made More Secure,R. G. Epstein,2008,10.1109/cseet.2008.13,Excluded at title and abstract,EC1,teaching
+496,IEEE,Integrating Agile Methods into a Level 5 CMMI-DEV Organization: a Case Study,G. Arauz,2016,10.1109/tla.2016.7459632,Not retrieved,EC5,full text not obtained
+498,IEEE,A Survey on the Role of LLMs in AI-Based Software Development: Augmentation and Latent Risks,M. B. Rashid,2025,10.1109/bigdata66926.2025.11401846,Excluded at title and abstract,EC1,LLM survey
+500,IEEE,Testing in an agile product development environment: An industry experience report,A. M. dos Santos,2011,10.1109/latw.2011.5985897,Excluded at title and abstract,EC2,testing experience
+502,IEEE,Agile-Transformation Organizational Development based on Portfolio Management,S. Bushuyev,2021,10.1109/idaacs53288.2021.9660972,Excluded at full text,EC1,"Mathematical project-portfolio selection model for agile transformation goals; not a software development method, no governance or auditability evidence."
+504,IEEE,RT-AIBI: A Real-Time AI-Augmented Business Intelligence Framework Leveraging Cloud Data Lakes for Agile Decision-Making,B. A. Aanand,2025,10.1109/apcit65661.2025.11411230,Excluded at title and abstract,EC1,BI framework
+506,IEEE,Improving the Public Procurement Process in Kenya Through the Public Procurement Information Portal (PPIP) Implementation,A. Chemutai,2025,10.23919/ist-africa67297.2025.11060549,Excluded at title and abstract,EC1,procurement portal
+508,IEEE,Cloud-Native Modernization of Legacy Enterprise Systems Using AI and DevSecOps,S. A. V. K. Sastry,2026,10.1109/icisc69558.2026.11681601,Excluded at title and abstract,EC1,cloud modernization
+510,IEEE,Security-Integrated DevOps: A Multidimensional Analysis of Models and Challenges,A. R. Yarava,2026,10.1109/iciics67880.2026.11483403,Not retrieved,EC5,full text not obtained
+512,IEEE,Ten Years of Chaos Engineering … Now What?,J. Owotogbe,2026,10.1109/mic.2026.3687071,Excluded at title and abstract,EC1,chaos engineering
+514,IEEE,CompTIA® SecurityX® CAS-005 Certification Guide: Master advanced security strategies and confidently take the new CAS-005 exam,M. Birch,2025,,Excluded at title and abstract,EC1,certification guide
+515,IEEE,Automate or Perish: Unleashing the Power of Devops Before it is too Late,M. Anastasov,2025,10.1109/zinc65316.2025.11103518,Not retrieved,EC5,"file unusable (wrong paper, truncated or abstract only)"
