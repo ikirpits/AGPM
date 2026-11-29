@@ -19,6 +19,8 @@ Supporting material for "The agility-governance gap in software development meth
 | agpm_kibo_exclusion.py | Sensitivity analysis excluding KIBO (the authors' own method) from the comparative set, with the exact Wilcoxon test, the X-Y correlation, quadrant counts and ranking agreement; writes agpm_kibo_exclusion.csv |
 | agpm_kibo_exclusion.csv | Output of agpm_kibo_exclusion.py |
 | AGPM_literature_screening_records.csv | The 277 unique records from the structured literature search of 28 November 2026 (318 refined records, 41 cross-database duplicates removed), with the outcome for each (excluded at title and abstract, not retrieved, excluded at full text, or included), the criterion code and a short note |
+| AGPM_search_queries.md | The search expressions used in ACM, Scopus and IEEE Xplore, with initial and refined counts |
+| AGPM_prisma_counts.csv | The selection counts of the PRISMA flow in machine-readable form |
 | agpm_caps_scenarios.csv | Output of agpm_caps_sensitivity.py |
 | AGPM_academic_background_summary.csv | Aggregate frequencies of self-reported academic background by group (Table 5). Not in the participant tab, to limit disclosure risk |
 | Supplementary_Table_S1_criterion_level.csv | Criterion-level agreement statistics (Supplementary Table S1 of the manuscript) |
@@ -34,6 +36,16 @@ License: scripts under MIT (LICENSE), data and documentation under CC BY 4.0 (DA
 The questionnaire consent promised that findings would be presented in summary form. For this reason the rater-level ratings (AGPM_dataset_anonymized.xlsx, including participant roles and experience) are not published in this repository. This package contains the code, the instruments and evidence cards, and all aggregate results. Requests for access to the restricted rater-level workbook may be considered subject to the original consent conditions and applicable institutional requirements.
 
 Without the workbook, run `python agpm_verify_aggregate.py` to recompute the headline results, the KIBO exclusion and the exclusions of G1, G4 and both from agpm_method_results.csv, and `python agpm_weight_sensitivity_aggregate.py` for the random and extreme criterion weights. Reliability, bootstrap, split-half, leave-one-rater-out and cap analyses need the rater-level workbook.
+
+## Quick start (public data)
+
+```
+pip install -r requirements.txt
+python agpm_verify_aggregate.py
+python agpm_weight_sensitivity_aggregate.py
+```
+
+These two scripts need only the files in this repository. The scripts in the run order below need the restricted rater-level workbook.
 
 ## Run order
 
