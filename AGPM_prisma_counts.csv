@@ -2,7 +2,7 @@ step,n,note
 Records identified,14673,ACM 7891 + Scopus 6437 + IEEE 345
 Records removed by query refinement,14355,
 Refined records,318,ACM 82 + Scopus 128 + IEEE 108
-Duplicates across databases removed,41,
+Duplicate records removed,41,
 Records screened (title and abstract),277,
 Records excluded at title and abstract,115,
 Reports sought for full-text retrieval,162,
