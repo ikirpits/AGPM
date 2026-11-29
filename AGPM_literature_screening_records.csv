@@ -52,7 +52,7 @@ record_no,databases,title,first_author,year,doi,stage_outcome,criterion_code,not
 94,ACM; Scopus,Governance of an agile software project,Talby D.,2009,10.1109/sdg.2009.5071336,Included,,
 96,ACM,The Security Intention Meeting Series as a way to increase visibility of software security decisions in agile development projects,T\ondel,2019,10.1145/3339252.3340337,Included,,
 98,ACM,How product owner teams scale agile methods to large distributed enterprises,Bass,2015,10.1007/s10664-014-9322-z,Excluded at title and abstract,EC2,product owner scaling without governance
-100,ACM; Scopus,"A framework to support the evaluation, adoption and improvement of agile methods in practice",Qumer A.,2008,10.1016/j.jss.2007.12.806,Not retrieved,EC5,full text not obtained
+100,ACM; Scopus,"A framework to support the evaluation, adoption and improvement of agile methods in practice",Qumer A.,2008,10.1016/j.jss.2007.12.806,Included,,
 102,ACM,Case Study of Agile Security Engineering: Building Identity Management for a Government Agency,Rindell,2017,10.4018/ijsse.2017010103,Not retrieved,EC5,full text not obtained
 104,ACM; IEEE,"Ahaa --agile, hybrid assessment method for automotive, safety critical smes",F. McCaffery,2008,10.1145/1368088.1368164,Included,,
 106,ACM,Investigating the role of Product Owner in Scrum teams: Differentiation between organisational and individual impacts and opportunities,Kadenic,2023,10.1016/j.jss.2023.111841,Excluded at title and abstract,EC2,product owner role
