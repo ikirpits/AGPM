@@ -1,0 +1,79 @@
+record_no,merge_type,database,title,year,doi
+1,across databases,ACM,"KIBO, a new hybrid software development method with enhanced information systems auditing capability",2026,10.1016/j.infsof.2025.107958
+1,across databases,Scopus,"KIBO, a new hybrid software development method with enhanced information systems auditing capability",2026,10.1016/j.infsof.2025.107958
+3,across databases,ACM,Agile governance practices by aligning CMMI V2.0 with portfolio SAFe 5.0,2025,10.1016/j.csi.2024.103881
+3,across databases,Scopus,Agile governance practices by aligning CMMI V2.0 with portfolio SAFe 5.0,2025,10.1016/j.csi.2024.103881
+13,across databases,ACM,The Evolution of Agile and Hybrid Project Management Methodologies: A Systematic Literature Review,2026,10.1145/3779657.3779696
+13,across databases,Scopus,The Evolution of Agile and Hybrid Project Management Methodologies: A Systematic Literature Review,2026,10.1145/3779657.3779696
+20,across databases,ACM,"Balancing organizational alignment, team autonomy, and control in large-scale agile organizations",2026,10.1016/j.infsof.2025.107998
+20,across databases,Scopus,"Balancing organizational alignment, team autonomy, and control in large-scale agile organizations",2026,10.1016/j.infsof.2025.107998
+26,across databases,ACM,Artefacts and agile method tailoring in large-scale offshore software development programmes,2016,10.1016/j.infsof.2016.03.001
+26,across databases,Scopus,Artefacts and agile method tailoring in large-scale offshore software development programmes,2016,10.1016/j.infsof.2016.03.001
+28,across databases,ACM,Security Under Pressure: How Agile Teams Experience and&nbsp;Manage Security Requirements,2026,10.1007/978-3-032-21423-2_8
+28,across databases,Scopus,Security Under Pressure: How Agile Teams Experience and Manage Security Requirements,2026,10.1007/978-3-032-21423-2_8
+30,across databases,ACM,Defining an integrated agile governance for large agile software development environments,2007,
+30,across databases,Scopus,Defining an integrated agile governance for large agile software development environments,2007,10.1007/978-3-540-73101-6_23
+34,across databases,ACM,Scaling agile software development through lean governance,2009,10.1109/sdg.2009.5071328
+34,across databases,Scopus,Scaling agile software development through lean governance,2009,10.1109/sdg.2009.5071328
+34,across databases,IEEE,Scaling agile software development through lean governance,2009,10.1109/sdg.2009.5071328
+36,across databases,ACM,Advancing XAI Development: An Agile Framework for Human-Centered and Explainable AI,2025,10.1007/978-3-031-93412-4_2
+36,across databases,Scopus,Advancing XAI Development: An Agile Framework for Human-Centered and Explainable AI,2025,10.1007/978-3-031-93412-4_2
+48,across databases,ACM,A Hybrid Project Management Framework for Large-Scale ERP Implementations: Design and Empirical Validation,2026,10.1145/3801619.3801645
+48,across databases,Scopus,A Hybrid Project Management Framework for Large-Scale ERP Implementations: Design and Empirical Validation,2026,10.1145/3801619.3801645
+52,across databases,ACM,Agile Software Development at Scale,2008,
+52,across databases,Scopus,Agile software development at scale,2008,10.1007/978-3-540-85279-7_1
+61,across databases,ACM,Toward Procedural AI Governance: Designing a Phase Model for AI Development Projects,2025,10.1007/978-3-031-93979-2_6
+61,across databases,Scopus,Toward Procedural AI Governance: Designing a Phase Model for AI Development Projects,2025,10.1007/978-3-031-93979-2_6
+63,across databases,ACM,Controlling and monitoring agile software development in three dutch product software companies,2009,10.1109/sdg.2009.5071334
+63,across databases,Scopus,Controlling and monitoring agile software development in three dutch product software companies,2009,10.1109/sdg.2009.5071334
+70,across databases,ACM,Organizational Type Mismatch in Agile SMEs,2023,10.1109/mitp.2023.3244409
+70,across databases,Scopus,Organizational Type Mismatch in Agile SMEs,2023,10.1109/mitp.2023.3244409
+70,across databases,IEEE,Organizational Type Mismatch in Agile SMEs,2023,10.1109/mitp.2023.3244409
+74,across databases,ACM,Development of Risk Controlling Mechanism and Tools for Agile Projects in Telecommunications,2020,10.1007/978-3-030-65729-1_23
+74,across databases,Scopus,Development of risk controlling mechanism and tools for agile projects in telecommunications,2020,10.1007/978-3-030-65729-1_23
+90,across databases,ACM,Beyond Vendor Lock-In: Hybrid EVM-based Event-Driven Architecture for Cross-Organization Collaboration: Trade-Offs DevOps Can Make: Cloud-Based Serverless vs Ethereum Serverless Contracts,2026,10.1145/3786157.3788572
+90,across databases,Scopus,Beyond Vendor Lock-In: Hybrid EVM-based Event-Driven Architecture for Cross-Organization Collaboration: Trade-Offs DevOps Can Make: Cloud-Based Serverless vs Ethereum Serverless Contracts,2026,10.1145/3786157.3788572
+94,across databases,ACM,Governance of an agile software project,2009,10.1109/sdg.2009.5071336
+94,across databases,Scopus,Governance of an agile software project,2009,10.1109/sdg.2009.5071336
+100,across databases,ACM,"A framework to support the evaluation, adoption and improvement of agile methods in practice",2008,10.1016/j.jss.2007.12.806
+100,across databases,Scopus,"A framework to support the evaluation, adoption and improvement of agile methods in practice",2008,10.1016/j.jss.2007.12.806
+104,across databases,ACM,"Ahaa --agile, hybrid assessment method for automotive, safety critical smes",2008,10.1145/1368088.1368164
+104,across databases,IEEE,"Ahaa --agile, hybrid assessment method for automotive, safety critical smes",2008,10.1145/1368088.1368164
+108,across databases,ACM,"Agility at scale: economic governance, measured improvement, and disciplined delivery",2013,
+108,across databases,Scopus,"Agility at scale: Economic governance, measured improvement, and disciplined delivery",2013,10.1109/icse.2013.6606636
+108,across databases,IEEE,"Agility at scale: Economic governance, measured improvement, and disciplined delivery",2013,10.1109/icse.2013.6606636
+128,across databases,ACM,Establishing an Agile Portfolio to Align IT Investments with Business Needs,2008,10.1109/agile.2008.29
+128,across databases,Scopus,Establishing an agile portfolio to align IT investments with business needs,2008,10.1109/agile.2008.29
+128,across databases,IEEE,Establishing an Agile Portfolio to Align IT Investments with Business Needs,2008,10.1109/agile.2008.29
+130,across databases,ACM,"Formalizing Agility, Part 2: How an Agile Organization Embraced the CMMI",2006,10.1109/agile.2006.30
+130,across databases,IEEE,"Formalizing agility, part 2: how an agile organization embraced the CMMI",2006,10.1109/agile.2006.30
+166,across databases,Scopus,Validation of a Governance Framework Supporting Security Controls across Emerging Systems,2025,10.1109/trustcom66490.2025.00362
+166,across databases,IEEE,Validation of a Governance Framework Supporting Security Controls across Emerging Systems,2025,10.1109/trustcom66490.2025.00362
+174,across databases,Scopus,Case Study of security development in an agile environment: Building identity management for a government agency,2016,10.1109/ares.2016.45
+174,across databases,IEEE,Case Study of Security Development in an Agile Environment: Building Identity Management for a Government Agency,2016,10.1109/ares.2016.45
+180,within a database,Scopus,Governance of Software Development: The Transition to Agile Scenario,2009,10.4018/978-1-60566-060-8.ch023
+180,within a database,Scopus,Governance of software development: The transition to agile scenario,2008,10.4018/978-1-60566-008-0.ch015
+185,across databases,Scopus,Agile Governance Guidelines for Software Development SMEs,2021,10.23919/cisti52073.2021.9476224
+185,across databases,IEEE,Agile Governance Guidelines for Software Development SMEs,2021,10.23919/cisti52073.2021.9476224
+200,across databases,Scopus,A DMAIC-Based Engineering Method for Agile-Lean Tailoring in DO-178C Software Verification,2026,10.1109/access.2026.3729359
+200,across databases,IEEE,A DMAIC-Based Engineering Method for Agile–Lean Tailoring in DO-178C Software Verification,2026,10.1109/access.2026.3729359
+206,across databases,Scopus,Scaling agile on large enterprise level - Systematic bundling and application of state of the art approaches for lasting agile transitions,2019,10.15439/2019f150
+206,across databases,IEEE,Scaling agile on large enterprise level – systematic bundling and application of state of the art approaches for lasting agile transitions,2019,10.15439/2019f150
+223,across databases,Scopus,"A non-invasive approach to trace architecture design, requirements specification and agile artifacts",2014,10.1109/aswec.2014.30
+223,across databases,IEEE,"A Non-invasive Approach to Trace Architecture Design, Requirements Specification and Agile Artifacts",2014,10.1109/aswec.2014.30
+230,across databases,Scopus,Inventory Management System for Self-Governance of a Poultry Slaughterhouse,2023,10.1109/icodsa58501.2023.10276894
+230,across databases,IEEE,Inventory Management System for Self-Governance of a Poultry Slaughterhouse,2023,10.1109/icodsa58501.2023.10276894
+244,within a database,Scopus,The Influence of Key Ambidextrous IT Governance Mechanisms on Digital Transformation and Organizational Performance in the Indonesian Banking and Insurance Industry,2024,
+244,within a database,Scopus,The Influence of Key Ambidextrous IT Governance Mechanisms on Digital Transformation and Organizational Performance in the Indonesian Banking and Insurance Industry,2024,
+254,within a database,Scopus,"Architecture and Patterns for IT Service Management, Resource Planning, and Governance: Making Shoes for the Cobbler's Children",2011,10.1016/c2010-0-65839-1
+254,within a database,Scopus,"Architecture and Patterns for IT Service Management, Resource Planning, and Governance: Making Shoes for the Cobbler's Children",2011,10.1016/c2010-0-65839-1
+263,across databases,Scopus,The Current State of Security Governance and Compliance in Large-Scale Agile Development: A Systematic Literature Review and Interview Study,2023,10.1109/cbi58679.2023.10187439
+263,across databases,IEEE,The Current State of Security Governance and Compliance in Large-Scale Agile Development: A Systematic Literature Review and Interview Study,2023,10.1109/cbi58679.2023.10187439
+269,within a database,Scopus,Risk and governance considerations in cloud era,2018,10.4018/978-1-5225-5481-3.ch022
+269,within a database,Scopus,Risk and governance considerations in cloud era,2016,10.4018/978-1-5225-0759-8.ch016
+315,across databases,Scopus,Using scrum for implementing IT governance with COBIT 5,2018,10.1109/edoc.2018.00033
+315,across databases,IEEE,Using Scrum for Implementing IT Governance with COBIT 5,2018,10.1109/edoc.2018.00033
+340,across databases,Scopus,Implementations of service oriented architecture and agile software development: What works and what are the challenges?,2016,10.1109/rcis.2016.7549345
+340,across databases,IEEE,Implementations of service oriented architecture and agile software development: What works and what are the challenges?,2016,10.1109/rcis.2016.7549345
+358,within a database,IEEE,IEEE Draft Standard for Framework and Definitions for Blockchain Governance,2023,
+358,within a database,IEEE,IEEE Draft Standard for Framework and Definitions for Blockchain Governance,2023,

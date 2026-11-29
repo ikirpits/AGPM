@@ -18,7 +18,8 @@ Supporting material for "The agility-governance gap in software development meth
 | agpm_robustness.py | Median aggregation, exclusion of G1 and G4, and alternative quadrant thresholds (2.75, 2.5, 3.25, 3.5) with bootstrap stability; writes agpm_robustness_scenarios.csv and agpm_threshold_stability.csv |
 | agpm_kibo_exclusion.py | Sensitivity analysis excluding KIBO (the authors' own method) from the comparative set, with the exact Wilcoxon test, the X-Y correlation, quadrant counts and ranking agreement; writes agpm_kibo_exclusion.csv |
 | agpm_kibo_exclusion.csv | Output of agpm_kibo_exclusion.py |
-| AGPM_literature_screening_records.csv | The 277 unique records from the structured literature search of 28 November 2026 (318 refined records, 41 cross-database duplicates removed), with the outcome for each (excluded at title and abstract, not retrieved, excluded at full text, or included), the criterion code and a short note |
+| AGPM_literature_screening_records.csv | The 277 unique records from the structured literature search of 28 November 2026 (318 refined records, 41 duplicates removed, 36 across databases and 5 within a database), with the outcome for each (excluded at title and abstract, not retrieved, excluded at full text, or included), the criterion code and a short note |
+| AGPM_deduplication_map.csv | The original records that were merged (41 removed), with database, title, year and DOI, keyed by record_no of the screening file |
 | AGPM_search_queries.md | The search expressions used in ACM, Scopus and IEEE Xplore, with initial and refined counts |
 | AGPM_prisma_counts.csv | The selection counts of the PRISMA flow in machine-readable form |
 | agpm_caps_scenarios.csv | Output of agpm_caps_sensitivity.py |
