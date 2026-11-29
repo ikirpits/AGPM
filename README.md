@@ -15,7 +15,7 @@ Supporting material for "The agility-governance gap in software development meth
 | Code.gs | Google Apps Script used in the rating workbook: bootstrap, split-half agreement, quadrant stability, sensitivity and bias tabs (seed 2026, 5,000 resamples) |
 | agpm_weight_sensitivity.py | Random-weight robustness analysis (10,000 Dirichlet draws, seed 2026) read from the anonymized workbook |
 | agpm_caps_sensitivity.py | Optional-element cap scenarios (Table 10), computed from the ratings and instruments/AGPM_caps_classification.csv; writes agpm_caps_scenarios.csv |
-| agpm_robustness.py | Median aggregation, exclusion of G1 and G4, and alternative quadrant thresholds (2.75, 2.5, 3.25, 3.5) with bootstrap stability; writes agpm_robustness_scenarios.csv and agpm_threshold_stability.csv |
+| agpm_robustness.py | Median aggregation, exclusion of G1 and G4, and alternative quadrant thresholds (2.75, 2.5, 3.25, 3.5) with bootstrap stability; writes agpm_robustness_scenarios.csv, agpm_threshold_stability.csv and the Python rows of agpm_threshold_stability_by_method.csv |
 | agpm_kibo_exclusion.py | Sensitivity analysis excluding KIBO (the authors' own method) from the comparative set, with the exact Wilcoxon test, the X-Y correlation, quadrant counts and ranking agreement; writes agpm_kibo_exclusion.csv |
 | agpm_kibo_exclusion.csv | Output of agpm_kibo_exclusion.py |
 | AGPM_literature_screening_records.csv | The 277 unique records from the structured literature search of 28 November 2026 (318 refined records, 41 duplicates removed, 36 across databases and 5 within a database), with the outcome for each (excluded at title and abstract, not retrieved, excluded at full text, or included), the criterion code and a short note |
@@ -24,6 +24,7 @@ Supporting material for "The agility-governance gap in software development meth
 | AGPM_search_queries.md | The search expressions used in ACM, Scopus and IEEE Xplore, with initial and refined counts |
 | AGPM_prisma_counts.csv | The selection counts of the PRISMA flow in machine-readable form |
 | agpm_caps_scenarios.csv | Output of agpm_caps_sensitivity.py |
+| agpm_threshold_stability_by_method.csv | Share of 5,000 bootstrap resamples in which each of the 20 methods keeps its quadrant at thresholds 2.5, 2.75, 3.0, 3.25 and 3.5, for two implementations kept separately. Code.gs rows are the integer percentages recorded in tab 4 of the rating workbook (recalculation of 25/11/2026), which are the values reported in the manuscript. Python rows are unrounded (agpm_robustness.py, seed 2026). The two generators differ slightly. At 3.25, PRINCE2 Agile is at 90% in Code.gs and 89.76% in Python, so 16 and 15 methods reach 90% stability |
 | AGPM_academic_background_summary.csv | Aggregate frequencies of self-reported academic background by group (Table 5). Not in the participant tab, to limit disclosure risk |
 | Supplementary_Table_S1_criterion_level.csv | Criterion-level agreement statistics (Supplementary Table S1 of the manuscript) |
 | AGPM_Table2_research_design.xlsx | Editable version of Table 2 (research design) |

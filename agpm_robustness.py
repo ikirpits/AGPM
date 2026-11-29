@@ -59,3 +59,16 @@ for t in (3.25,):
     share = (quad(XB, YB, t) == quad(x0, y0, t)).mean(0)
     near = [(methods[i], round(float(share[i]), 3)) for i in np.argsort(np.abs(share - .9))[:3]]
     print('\nClosest to 90 percent at', t, near)
+
+# method-level stability for every threshold, Python implementation (numpy PCG64, seed SEED, unrounded shares).
+# The Code.gs rows (integer percentages as recorded in tab 4 on 25/11/2026) are kept as they are in the file and never overwritten.
+import os
+OUT = 'agpm_threshold_stability_by_method.csv'
+py = []
+for t in (2.5, 2.75, 3.0, 3.25, 3.5):
+    base = quad(x0, y0, t); share = (quad(XB, YB, t) == base).mean(0)
+    for i, m in enumerate(methods):
+        py.append(dict(method=m, threshold=t, primary_quadrant=base[i], bootstrap_resamples=NB, quadrant_stability=round(float(share[i]), 4),
+                       stable_at_90pct=bool(share[i] >= .9), implementation='Python', random_seed=SEED))
+old = pd.read_csv(OUT) if os.path.exists(OUT) else pd.DataFrame(columns=list(py[0]))
+pd.concat([old[old.implementation != 'Python'], pd.DataFrame(py)]).to_csv(OUT, index=False)
