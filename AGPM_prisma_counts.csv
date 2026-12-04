@@ -1,10 +1,10 @@
 step,n,note
-Records identified,14673,ACM 7891 + Scopus 6437 + IEEE 345
-Records removed by query refinement,14355,
-Refined records,318,ACM 82 + Scopus 128 + IEEE 108
+Records identified,14576,ACM 7790 + Scopus 6443 + IEEE 343
+Records removed by query refinement,14259,
+Refined records,317,ACM 82 + Scopus 127 + IEEE 108
 Duplicate records removed,41,
-Records screened (title and abstract),277,
-Records excluded at title and abstract,115,
+Records screened (title and abstract),276,
+Records excluded at title and abstract,114,
 Reports sought for full-text retrieval,162,
 Reports not retrieved,66,
 Reports assessed for eligibility,96,
