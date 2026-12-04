@@ -1,4 +1,6 @@
-# Structured literature search, 31 October 2026
+# Structured literature search (closing date 31 October 2026)
+
+Result counts are reported as of 31 October 2026, the closing date of the search.
 
 Search expressions as used in the three databases (reproduced from Appendix A of the manuscript).
 
