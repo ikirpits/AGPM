@@ -1,104 +1,104 @@
 method,threshold,primary_quadrant,bootstrap_resamples,quadrant_stability,stable_at_90pct,implementation,random_seed
-ASD,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-AUP,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-Crystal,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-DAD,2.5,AG,5000,1.0,True,Code.gs,not recorded
-DSDM,2.5,AG,5000,1.0,True,Code.gs,not recorded
-DevOps,2.5,AG,5000,1.0,True,Code.gs,not recorded
-FDD,2.5,Ag,5000,0.53,False,Code.gs,not recorded
-KIBO,2.5,AG,5000,1.0,True,Code.gs,not recorded
-Kanban,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-LeSS,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-MSF,2.5,AG,5000,0.93,True,Code.gs,not recorded
-PRINCE2 Agile,2.5,AG,5000,1.0,True,Code.gs,not recorded
-SAFe,2.5,AG,5000,1.0,True,Code.gs,not recorded
-Scrum,2.5,AG,5000,0.78,False,Code.gs,not recorded
-Scrumban,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-Spiral,2.5,Ag,5000,1.0,True,Code.gs,not recorded
-UP/RUP,2.5,AG,5000,1.0,True,Code.gs,not recorded
-V-Model,2.5,aG,5000,0.97,True,Code.gs,not recorded
-Waterfall,2.5,aG,5000,0.83,False,Code.gs,not recorded
-XP,2.5,Ag,5000,0.52,False,Code.gs,not recorded
-ASD,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-AUP,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-Crystal,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-DAD,2.75,AG,5000,0.78,False,Code.gs,not recorded
-DSDM,2.75,AG,5000,1.0,True,Code.gs,not recorded
-DevOps,2.75,AG,5000,1.0,True,Code.gs,not recorded
-FDD,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-KIBO,2.75,AG,5000,1.0,True,Code.gs,not recorded
-Kanban,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-LeSS,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-MSF,2.75,aG,5000,0.92,True,Code.gs,not recorded
-PRINCE2 Agile,2.75,AG,5000,1.0,True,Code.gs,not recorded
-SAFe,2.75,AG,5000,1.0,True,Code.gs,not recorded
-Scrum,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-Scrumban,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-Spiral,2.75,Ag,5000,1.0,True,Code.gs,not recorded
-UP/RUP,2.75,AG,5000,0.99,True,Code.gs,not recorded
-V-Model,2.75,ag,5000,0.67,False,Code.gs,not recorded
-Waterfall,2.75,ag,5000,0.94,True,Code.gs,not recorded
-XP,2.75,Ag,5000,0.98,True,Code.gs,not recorded
-ASD,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-AUP,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-Crystal,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-DAD,3.0,Ag,5000,0.97,True,Code.gs,not recorded
-DSDM,3.0,AG,5000,1.0,True,Code.gs,not recorded
-DevOps,3.0,AG,5000,1.0,True,Code.gs,not recorded
-FDD,3.0,Ag,5000,0.98,True,Code.gs,not recorded
-KIBO,3.0,AG,5000,1.0,True,Code.gs,not recorded
-Kanban,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-LeSS,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-MSF,3.0,ag,5000,0.79,False,Code.gs,not recorded
-PRINCE2 Agile,3.0,AG,5000,1.0,True,Code.gs,not recorded
-SAFe,3.0,AG,5000,1.0,True,Code.gs,not recorded
-Scrum,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-Scrumban,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-Spiral,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-UP/RUP,3.0,aG,5000,0.84,False,Code.gs,not recorded
-V-Model,3.0,ag,5000,0.99,True,Code.gs,not recorded
-Waterfall,3.0,ag,5000,1.0,True,Code.gs,not recorded
-XP,3.0,Ag,5000,1.0,True,Code.gs,not recorded
-ASD,3.25,Ag,5000,0.82,False,Code.gs,not recorded
-AUP,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-Crystal,3.25,ag,5000,0.72,False,Code.gs,not recorded
-DAD,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-DSDM,3.25,AG,5000,1.0,True,Code.gs,not recorded
-DevOps,3.25,Ag,5000,0.75,False,Code.gs,not recorded
-FDD,3.25,ag,5000,0.97,True,Code.gs,not recorded
-KIBO,3.25,AG,5000,0.99,True,Code.gs,not recorded
-Kanban,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-LeSS,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-MSF,3.25,ag,5000,1.0,True,Code.gs,not recorded
-PRINCE2 Agile,3.25,AG,5000,0.9,True,Code.gs,not recorded
-SAFe,3.25,AG,5000,1.0,True,Code.gs,not recorded
-Scrum,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-Scrumban,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-Spiral,3.25,Ag,5000,0.69,False,Code.gs,not recorded
-UP/RUP,3.25,ag,5000,0.95,True,Code.gs,not recorded
-V-Model,3.25,ag,5000,1.0,True,Code.gs,not recorded
-Waterfall,3.25,ag,5000,1.0,True,Code.gs,not recorded
-XP,3.25,Ag,5000,1.0,True,Code.gs,not recorded
-ASD,3.5,ag,5000,1.0,True,Code.gs,not recorded
-AUP,3.5,ag,5000,0.71,False,Code.gs,not recorded
-Crystal,3.5,ag,5000,1.0,True,Code.gs,not recorded
-DAD,3.5,Ag,5000,1.0,True,Code.gs,not recorded
-DSDM,3.5,ag,5000,0.53,False,Code.gs,not recorded
-DevOps,3.5,Ag,5000,1.0,True,Code.gs,not recorded
-FDD,3.5,ag,5000,1.0,True,Code.gs,not recorded
-KIBO,3.5,Ag,5000,0.88,False,Code.gs,not recorded
-Kanban,3.5,Ag,5000,1.0,True,Code.gs,not recorded
-LeSS,3.5,Ag,5000,1.0,True,Code.gs,not recorded
-MSF,3.5,ag,5000,1.0,True,Code.gs,not recorded
-PRINCE2 Agile,3.5,ag,5000,0.64,False,Code.gs,not recorded
-SAFe,3.5,AG,5000,1.0,True,Code.gs,not recorded
-Scrum,3.5,Ag,5000,1.0,True,Code.gs,not recorded
-Scrumban,3.5,Ag,5000,1.0,True,Code.gs,not recorded
-Spiral,3.5,ag,5000,0.99,True,Code.gs,not recorded
-UP/RUP,3.5,ag,5000,1.0,True,Code.gs,not recorded
-V-Model,3.5,ag,5000,1.0,True,Code.gs,not recorded
-Waterfall,3.5,ag,5000,1.0,True,Code.gs,not recorded
-XP,3.5,Ag,5000,1.0,True,Code.gs,not recorded
+ASD,2.5,Ag,5000,0.9998,True,Code.gs,2026
+AUP,2.5,Ag,5000,0.9998,True,Code.gs,2026
+Crystal,2.5,Ag,5000,1.0,True,Code.gs,2026
+DAD,2.5,AG,5000,0.9996,True,Code.gs,2026
+DSDM,2.5,AG,5000,1.0,True,Code.gs,2026
+DevOps,2.5,AG,5000,1.0,True,Code.gs,2026
+FDD,2.5,Ag,5000,0.5322,False,Code.gs,2026
+KIBO,2.5,AG,5000,1.0,True,Code.gs,2026
+Kanban,2.5,Ag,5000,1.0,True,Code.gs,2026
+LeSS,2.5,Ag,5000,1.0,True,Code.gs,2026
+MSF,2.5,AG,5000,0.9272,True,Code.gs,2026
+PRINCE2 Agile,2.5,AG,5000,1.0,True,Code.gs,2026
+SAFe,2.5,AG,5000,1.0,True,Code.gs,2026
+Scrum,2.5,AG,5000,0.7786,False,Code.gs,2026
+Scrumban,2.5,Ag,5000,1.0,True,Code.gs,2026
+Spiral,2.5,Ag,5000,0.9994,True,Code.gs,2026
+UP/RUP,2.5,AG,5000,1.0,True,Code.gs,2026
+V-Model,2.5,aG,5000,0.97,True,Code.gs,2026
+Waterfall,2.5,aG,5000,0.8342,False,Code.gs,2026
+XP,2.5,Ag,5000,0.5202,False,Code.gs,2026
+ASD,2.75,Ag,5000,1.0,True,Code.gs,2026
+AUP,2.75,Ag,5000,1.0,True,Code.gs,2026
+Crystal,2.75,Ag,5000,1.0,True,Code.gs,2026
+DAD,2.75,AG,5000,0.7782,False,Code.gs,2026
+DSDM,2.75,AG,5000,1.0,True,Code.gs,2026
+DevOps,2.75,AG,5000,1.0,True,Code.gs,2026
+FDD,2.75,Ag,5000,0.9988,True,Code.gs,2026
+KIBO,2.75,AG,5000,1.0,True,Code.gs,2026
+Kanban,2.75,Ag,5000,1.0,True,Code.gs,2026
+LeSS,2.75,Ag,5000,1.0,True,Code.gs,2026
+MSF,2.75,aG,5000,0.921,True,Code.gs,2026
+PRINCE2 Agile,2.75,AG,5000,1.0,True,Code.gs,2026
+SAFe,2.75,AG,5000,1.0,True,Code.gs,2026
+Scrum,2.75,Ag,5000,0.9952,True,Code.gs,2026
+Scrumban,2.75,Ag,5000,1.0,True,Code.gs,2026
+Spiral,2.75,Ag,5000,1.0,True,Code.gs,2026
+UP/RUP,2.75,AG,5000,0.9914,True,Code.gs,2026
+V-Model,2.75,ag,5000,0.6698,False,Code.gs,2026
+Waterfall,2.75,ag,5000,0.9406,True,Code.gs,2026
+XP,2.75,Ag,5000,0.98,True,Code.gs,2026
+ASD,3.0,Ag,5000,1.0,True,Code.gs,2026
+AUP,3.0,Ag,5000,1.0,True,Code.gs,2026
+Crystal,3.0,Ag,5000,0.999,True,Code.gs,2026
+DAD,3.0,Ag,5000,0.9708,True,Code.gs,2026
+DSDM,3.0,AG,5000,1.0,True,Code.gs,2026
+DevOps,3.0,AG,5000,0.995,True,Code.gs,2026
+FDD,3.0,Ag,5000,0.983,True,Code.gs,2026
+KIBO,3.0,AG,5000,1.0,True,Code.gs,2026
+Kanban,3.0,Ag,5000,1.0,True,Code.gs,2026
+LeSS,3.0,Ag,5000,1.0,True,Code.gs,2026
+MSF,3.0,ag,5000,0.789,False,Code.gs,2026
+PRINCE2 Agile,3.0,AG,5000,1.0,True,Code.gs,2026
+SAFe,3.0,AG,5000,1.0,True,Code.gs,2026
+Scrum,3.0,Ag,5000,1.0,True,Code.gs,2026
+Scrumban,3.0,Ag,5000,1.0,True,Code.gs,2026
+Spiral,3.0,Ag,5000,0.9996,True,Code.gs,2026
+UP/RUP,3.0,aG,5000,0.8406,False,Code.gs,2026
+V-Model,3.0,ag,5000,0.9882,True,Code.gs,2026
+Waterfall,3.0,ag,5000,1.0,True,Code.gs,2026
+XP,3.0,Ag,5000,1.0,True,Code.gs,2026
+ASD,3.25,Ag,5000,0.8232,False,Code.gs,2026
+AUP,3.25,Ag,5000,0.9996,True,Code.gs,2026
+Crystal,3.25,ag,5000,0.72,False,Code.gs,2026
+DAD,3.25,Ag,5000,1.0,True,Code.gs,2026
+DSDM,3.25,AG,5000,0.9954,True,Code.gs,2026
+DevOps,3.25,Ag,5000,0.7454,False,Code.gs,2026
+FDD,3.25,ag,5000,0.97,True,Code.gs,2026
+KIBO,3.25,AG,5000,0.9924,True,Code.gs,2026
+Kanban,3.25,Ag,5000,1.0,True,Code.gs,2026
+LeSS,3.25,Ag,5000,1.0,True,Code.gs,2026
+MSF,3.25,ag,5000,1.0,True,Code.gs,2026
+PRINCE2 Agile,3.25,AG,5000,0.8998,False,Code.gs,2026
+SAFe,3.25,AG,5000,1.0,True,Code.gs,2026
+Scrum,3.25,Ag,5000,1.0,True,Code.gs,2026
+Scrumban,3.25,Ag,5000,1.0,True,Code.gs,2026
+Spiral,3.25,Ag,5000,0.6906,False,Code.gs,2026
+UP/RUP,3.25,ag,5000,0.9456,True,Code.gs,2026
+V-Model,3.25,ag,5000,1.0,True,Code.gs,2026
+Waterfall,3.25,ag,5000,1.0,True,Code.gs,2026
+XP,3.25,Ag,5000,1.0,True,Code.gs,2026
+ASD,3.5,ag,5000,0.9984,True,Code.gs,2026
+AUP,3.5,ag,5000,0.7126,False,Code.gs,2026
+Crystal,3.5,ag,5000,1.0,True,Code.gs,2026
+DAD,3.5,Ag,5000,1.0,True,Code.gs,2026
+DSDM,3.5,ag,5000,0.532,False,Code.gs,2026
+DevOps,3.5,Ag,5000,0.9996,True,Code.gs,2026
+FDD,3.5,ag,5000,1.0,True,Code.gs,2026
+KIBO,3.5,Ag,5000,0.8818,False,Code.gs,2026
+Kanban,3.5,Ag,5000,1.0,True,Code.gs,2026
+LeSS,3.5,Ag,5000,1.0,True,Code.gs,2026
+MSF,3.5,ag,5000,1.0,True,Code.gs,2026
+PRINCE2 Agile,3.5,ag,5000,0.6394,False,Code.gs,2026
+SAFe,3.5,AG,5000,0.999,True,Code.gs,2026
+Scrum,3.5,Ag,5000,1.0,True,Code.gs,2026
+Scrumban,3.5,Ag,5000,1.0,True,Code.gs,2026
+Spiral,3.5,ag,5000,0.9932,True,Code.gs,2026
+UP/RUP,3.5,ag,5000,1.0,True,Code.gs,2026
+V-Model,3.5,ag,5000,1.0,True,Code.gs,2026
+Waterfall,3.5,ag,5000,1.0,True,Code.gs,2026
+XP,3.5,Ag,5000,1.0,True,Code.gs,2026
 ASD,2.5,Ag,5000,0.9998,True,Python,2026
 AUP,2.5,Ag,5000,1.0,True,Python,2026
 Crystal,2.5,Ag,5000,1.0,True,Python,2026

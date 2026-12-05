@@ -103,10 +103,10 @@ function agpmRecompute() {
   var t4 = ss.getSheetByName('4 Quadrants'), q = {}, q2 = {};
   M.forEach(function (m) {
     var row = [];
-    [3, 2.75, 2.5].forEach(function (t) { var base = quad(full[m].X, full[m].Y, t), k = 0; B.forEach(function (bb) { if (quad(bb[m].X, bb[m].Y, t) === base) k++; }); row.push(Math.round(100 * k / B.length)); });
+    [3, 2.75, 2.5].forEach(function (t) { var base = quad(full[m].X, full[m].Y, t), k = 0; B.forEach(function (bb) { if (quad(bb[m].X, bb[m].Y, t) === base) k++; }); row.push((100 * k / B.length)); });
     var xs = B.map(function (bb) { return bb[m].X; }), ys = B.map(function (bb) { return bb[m].Y; });
     q[m] = row.concat([r2(pct(xs, .025)), r2(pct(xs, .975)), r2(pct(ys, .025)), r2(pct(ys, .975))]);
-    q2[m] = [3.25, 3.5].map(function (t) { var base = quad(full[m].X, full[m].Y, t), k = 0; B.forEach(function (bb) { if (quad(bb[m].X, bb[m].Y, t) === base) k++; }); return Math.round(100 * k / B.length); });
+    q2[m] = [3.25, 3.5].map(function (t) { var base = quad(full[m].X, full[m].Y, t), k = 0; B.forEach(function (bb) { if (quad(bb[m].X, bb[m].Y, t) === base) k++; }); return (100 * k / B.length); });
   });
   writeByMethod(t4, 7, 26, 5, q); writeByMethod(t4, 7, 26, 12, q2); t4.getRange('B4').setValue(stamp);
   // tab 5
