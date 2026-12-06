@@ -14,7 +14,7 @@ Supporting material for "The agility-governance gap in software development meth
 | agpm_reliability.py | Ordinal alpha, ICC(A,1), ICC(A,k), rater-pair agreement, split-half and leave-one-rater-out stability, from the anonymized workbook (reproduces Supplementary Table S1) |
 | Code.gs | Google Apps Script used in the rating workbook: bootstrap, split-half agreement, quadrant stability, sensitivity and bias tabs (seed 2026, 5,000 resamples) |
 | agpm_weight_sensitivity.py | Random-weight robustness analysis (10,000 Dirichlet draws, seed 2026) read from the anonymized workbook |
-| agpm_caps_sensitivity.py | Optional-element cap scenarios (Table 8), computed from the ratings and instruments/AGPM_caps_classification.csv; writes agpm_caps_scenarios.csv |
+| agpm_caps_sensitivity.py | Optional-element cap scenarios (Table 9), computed from the ratings and instruments/AGPM_caps_classification.csv; writes agpm_caps_scenarios.csv |
 | agpm_robustness.py | Median aggregation, exclusion of G1 and G4, and alternative quadrant thresholds (2.75, 2.5, 3.25, 3.5) with bootstrap stability; writes agpm_robustness_scenarios.csv, agpm_threshold_stability_python.csv and the Python rows of agpm_threshold_stability_by_method.csv |
 | agpm_kibo_exclusion.py | Sensitivity analysis excluding KIBO (the authors' own method) from the comparative set, with the exact Wilcoxon test, the X-Y correlation, quadrant counts and ranking agreement; writes agpm_kibo_exclusion.csv |
 | agpm_kibo_exclusion.csv | Output of agpm_kibo_exclusion.py |
