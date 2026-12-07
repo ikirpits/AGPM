@@ -14,7 +14,7 @@ Supporting material for "The agility-governance gap in software development meth
 | agpm_reliability.py | Ordinal alpha, ICC(A,1), ICC(A,k), rater-pair agreement, split-half and leave-one-rater-out stability, from the anonymized workbook (reproduces Supplementary Table S1) |
 | Code.gs | Google Apps Script used in the rating workbook: bootstrap, split-half agreement, quadrant stability, sensitivity and bias tabs (seed 2026, 5,000 resamples) |
 | agpm_weight_sensitivity.py | Random-weight robustness analysis (10,000 Dirichlet draws, seed 2026) read from the anonymized workbook |
-| agpm_caps_sensitivity.py | Optional-element cap scenarios (Table 9), computed from the ratings and instruments/AGPM_caps_classification.csv; writes agpm_caps_scenarios.csv |
+| agpm_caps_sensitivity.py | Optional-element cap scenarios (Supplementary Table S5), computed from the ratings and instruments/AGPM_caps_classification.csv; writes agpm_caps_scenarios.csv |
 | agpm_robustness.py | Median aggregation, exclusion of G1 and G4, and alternative quadrant thresholds (2.75, 2.5, 3.25, 3.5) with bootstrap stability; writes agpm_robustness_scenarios.csv, agpm_threshold_stability_python.csv and the Python rows of agpm_threshold_stability_by_method.csv |
 | agpm_kibo_exclusion.py | Sensitivity analysis excluding KIBO (the authors' own method) from the comparative set, with the exact Wilcoxon test, the X-Y correlation, quadrant counts and ranking agreement; writes agpm_kibo_exclusion.csv |
 | agpm_kibo_exclusion.csv | Output of agpm_kibo_exclusion.py |
@@ -30,7 +30,8 @@ Supporting material for "The agility-governance gap in software development meth
 | AGPM_academic_background_summary.csv | Aggregate frequencies of self-reported academic background by group (Supplementary Table S4). Not in the participant tab, to limit disclosure risk |
 | Supplementary_Table_S1_criterion_level.csv | Criterion-level agreement statistics (Supplementary Table S1 of the manuscript) |
 | AGPM_Table2_research_design.xlsx | Editable version of Table 2 (research design) |
-| AGPM_Fig2_positioning_matrix.xlsx, AGPM_Fig3_GABS.xlsx, AGPM_Fig4_heatmap.xlsx | Native Excel versions of the positioning figure, the GABS ranking figure and the criterion heatmap, with the criterion means and formulas behind them (rater-level ratings removed) |
+| AGPM_Fig2_rater_profile.xlsx | Rater profile by questionnaire group (academic background, experience, role) with the native Excel chart behind Fig. 2. Aggregate counts only, as in Supplementary Table S4 |
+| AGPM_Fig3_positioning_matrix.xlsx, AGPM_Fig4_GABS.xlsx, AGPM_Fig5_heatmap.xlsx | Native Excel versions of the positioning figure, the GABS ranking figure and the criterion heatmap, with the criterion means and formulas behind them (rater-level ratings removed) |
 | instruments/ | Text of the four questionnaire forms (Groups A and B, sessions 1 and 2: consent, instructions, scales, item structure), the 200 evidence cards with sources (AGPM_evidence_cards.csv) and the author classification of the 80 governance cells as prescribed, optional or tailorable (AGPM_caps_classification.csv, with the basis and the card sources). Extracted from the Jotforms. No responses or emails |
 | Agility_criteria_cards.pptx, Governance_criteria_cards.pptx | The anchored five-point rating scales of the ten criteria shown to raters. The 200 method-specific evidence cards are in instruments/AGPM_evidence_cards.csv |
 
@@ -77,7 +78,7 @@ Expected primary results: mean X 3.4109, mean Y 2.6649, mean gap -0.7459 (conven
 - Rater identifiers are random. Emails, comments and free text are not included. Roles with fewer than three raters are shown as Other in the restricted workbook.
 - The Apps Script reads a private tab (Form responses) that contains emails and is not part of this package. The restricted workbook contains the resulting anonymized ratings.
 - Scores are used as given. No missing scores were imputed. Where a rater submitted more than once for the same group and session, the latest submission was used.
-- The figure workbooks recalculate X, Y and GABS from the criterion means they contain. Bootstrap limits in them are inputs copied from Code.gs. The last column of the Fig. 2 workbook is the exact share of the 5,000 Code.gs resamples in which a method stays in its quadrant at the 3.0 threshold, as in tab 4 of the rating workbook. agpm_verify.py reproduces these shares with a different random generator, so they can differ by about one percentage point (for example DevOps 99.3% against 99.5%).
+- The figure workbooks recalculate X, Y and GABS from the criterion means they contain. Bootstrap limits in them are inputs copied from Code.gs. The last column of the Fig. 3 workbook is the exact share of the 5,000 Code.gs resamples in which a method stays in its quadrant at the 3.0 threshold, as in tab 4 of the rating workbook. agpm_verify.py reproduces these shares with a different random generator, so they can differ by about one percentage point (for example DevOps 99.3% against 99.5%).
 - agpm_reliability.py uses seed 2026 for the split-half splits. Its mean split-half rho (0.967) and fifth percentile (0.931) differ by 0.001 from the Code.gs values (0.966 and 0.932) because the generators differ. It also reports that the top three methods are unchanged in all 88 leave-one-rater-out runs.
 - The rating scales, consent text and evidence cards shown to raters are in instruments/ and in the two criteria-card pptx files. The stored form responses contain emails and are not part of this package.
 
