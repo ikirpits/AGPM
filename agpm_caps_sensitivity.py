@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Optional-element cap scenarios (manuscript Table 10), from the anonymized ratings and the
+"""Optional-element cap scenarios (Supplementary Table S5), from the anonymized ratings and the
 author classification in instruments/AGPM_caps_classification.csv (80 governance cells, G2 to G5;
 10 cells in 5 methods are optional or tailorable; the classification is author-coded from the evidence
 cards and not independently verified).
