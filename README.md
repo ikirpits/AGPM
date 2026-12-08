@@ -68,7 +68,7 @@ python agpm_robustness.py AGPM_dataset_anonymized.xlsx
 python agpm_kibo_exclusion.py AGPM_dataset_anonymized.xlsx
 ```
 
-All scripts were run in a clean environment with the library versions pinned in requirements.txt (pandas 3.0.5, numpy 2.5.3, scipy 1.18.1, openpyxl 3.1.5).
+All scripts were run in a clean Python 3.13 virtual environment created with `pip install -r requirements.txt`, using the pinned library versions (pandas 3.0.5, numpy 2.5.3, scipy 1.18.1, openpyxl 3.1.5).
 
 Expected primary results: mean X 3.4109, mean Y 2.6649, mean gap -0.7459 (convention: gap = Y - X, governance minus agility), Wilcoxon exact p = 0.00486 (W = 32), normal approximation p = 0.0064, Spearman rho = -0.0556 (p = 0.8158). SAFe ranks first (GABS 3.898), DevOps second, KIBO third. FDD (2.7777) ranks 10 and Kanban (2.7775) ranks 11, using unrounded GABS.
 

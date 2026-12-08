@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this package, please cite it as below."
-title: "AGPM reproducibility package: analysis scripts, instruments and aggregate results and materials for the agility-governance gap study"
+message: "If you use this package, please cite it as below. Code is licensed under MIT (LICENSE). Data, instruments and documentation are licensed under CC BY 4.0 (DATA_LICENSE.md)."
+title: "Supplementary material and data package: The agility-governance gap in software development methods"
 type: dataset
 authors:
   - family-names: "Kirpitsas"
@@ -10,7 +10,9 @@ authors:
     given-names: "Theodore P."
     affiliation: "Department of Informatics, Democritus University of Thrace"
 repository-code: "https://github.com/ikirpits/AGPM"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 keywords:
   - agile
   - governance
